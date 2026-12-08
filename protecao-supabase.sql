@@ -57,11 +57,11 @@ begin
    total_limit := saved_total;
   end if;
   if old_room is not distinct from p_room then
-   select j into old_entry from jsonb_array_elements(coalesce(old_entries,'[]'::jsonb)) j where j->>'item_id'=item limit 1;
+   select prior.value into old_entry from jsonb_array_elements(coalesce(old_entries,'[]'::jsonb)) as prior(value) where prior.value->>'item_id'=item limit 1;
    if old_entry is not null then
-    select greatest(cell_limit,coalesce(max((n::text)::numeric),0)),
-     case when total_limit is null then null else greatest(total_limit,coalesce(sum((n::text)::numeric),0)) end
-     into cell_limit,total_limit from jsonb_array_elements(old_entry->'cells') n;
+    select greatest(cell_limit,coalesce(max((prior.value::text)::numeric),0)),
+     case when total_limit is null then null else greatest(total_limit,coalesce(sum((prior.value::text)::numeric),0)) end
+     into cell_limit,total_limit from jsonb_array_elements(old_entry->'cells') as prior(value);
    end if;
   end if;
   for n in select value from jsonb_array_elements(e->'cells') loop
