@@ -66,7 +66,7 @@ const arsenalSizes={3:'Pequena',5:'Média',7:'Grande'};
 const arsenalAll=()=>Array.isArray(window.EDEN_ARSENAL)?window.EDEN_ARSENAL:[];
 const arsenalInside=(i,size)=>size>0&&Math.abs(i%9-4)<=(size-1)/2&&Math.abs(Math.floor(i/9)-4)<=(size-1)/2;
 const arsenalBase=r=>arsenalAll().find(x=>x.id===r?.data?.arsenalId);
-const arsenalLegacySize=d=>[3,5,7].find(size=>grid(d.grid).every((v,i)=>!v||arsenalInside(i,size))&&grid(d.secondary).every((v,i)=>!v||arsenalInside(i,size)))||7;
+const arsenalLegacySize=d=>[3,5,7].includes(d.size)?d.size:[3,5,7].find(size=>grid(d.grid).every((v,i)=>!v||arsenalInside(i,size))&&grid(d.secondary).every((v,i)=>!v||arsenalInside(i,size)))||7;
 let arsenalFilter='mine',arsenalCat='',arsenalRarity='',arsenalSize='';
 function arsenalGrid(values,size,onEdit){
  const g=node('div','pf-grid arsenal-grid'+(onEdit?' arsenal-grid-edit':''));
@@ -80,7 +80,7 @@ function openArsenalEditor(base,record){
  const dialog=$('itemDialog'),root=$('editorBody'),thisUser=user.id,thisEpoch=epoch;
  const old=record?.data||base,size=base?base.size:arsenalLegacySize(old),legacy=!base,initial=grid(base?.grid||old.original?.grid||old.grid);
  // Never discard previously saved out-of-bounds attacks or secondary grids silently.
- const incompatible=legacy&&(grid(old.grid).some((v,i)=>v&&!arsenalInside(i,size))||sum(old.secondary)>0);
+ const incompatible=legacy&&(grid(old.grid).some((v,i)=>v&&!arsenalInside(i,size))||initial.some((v,i)=>v&&!arsenalInside(i,size))||sum(old.secondary)>0||old.second||num(old.mana)>0||!!String(old.effect||'').trim()||num(old.rangeBonus)>0||num(old.durationBonus)>0||num(old.extraCost)>0);
  let d=grid(old.grid),name=old.name||base?.name||'Equipamento',notes=String(old.notes||''),changed=false,mode=1;editing=true;root.replaceChildren();$('editorTitle').textContent='Equipamento pessoal';
  root.append(node('p','pf-small',base?base.rarity+' · '+arsenalCats[base.category]+(size?' · '+arsenalSizes[size]+' · '+size+'×'+size:' · Defensivo'):'Equipamento anterior · '+size+'×'+size));
  const form=node('form','pf-editor-form'),fields=node('div','pf-fields'),panel=node('section','pf-grid-panel'),status=node('p','pf-small','Aquisição e aprimoramentos sujeitos à aprovação do mestre. Nenhum débito automático de Essência.');
@@ -90,7 +90,7 @@ function openArsenalEditor(base,record){
  const price=()=>size?calcCost({grid:d,secondary:blank(),second:false,mana:0,rangeBonus:0,durationBonus:0,extraCost:0},{grid:initial,mana:0}):0;
  function draw(focus){gRoot.replaceChildren();if(size){gRoot.append(arsenalGrid(d,size,(i,delta)=>{if(incompatible||!arsenalInside(i,size))return;d[i]=num(d[i]+(delta||mode));changed=true;draw(i)}));if(focus!==undefined)gRoot.querySelector('[data-cell="'+focus+'"]')?.focus({preventScroll:true})}stats.textContent=size?'Dano máximo: '+sum(d)+' PV · Aprimoramentos estimados: '+price()+' Ess.':'Sem grid de ataque.'}
  if(size){const tools=node('div','pf-row');tools.append(plus,minus);paint();panel.append(node('h3','','Grid de ataque '+size+'×'+size),tools,node('p','pf-small','Clique para alterar. Botão direito diminui 1.'),gRoot,stats);form.append(panel)}else form.append(panel),panel.append(node('h3','','Equipamento defensivo'),stats);
- if(incompatible)form.append(node('p','pf-warning','Este equipamento anterior possui um ataque fora das regras atuais ou um grid secundário. Não será sobrescrito. Adquira uma versão do Arsenal para usar o novo sistema.'));
+ if(incompatible)form.append(node('p','pf-warning','Este equipamento anterior possui propriedades incompatíveis com as novas regras. Não será sobrescrito. Adquira uma versão do Arsenal para usar o novo sistema.'));
  const actions=node('div','pf-row'),save=node('button','pf-primary','Salvar na minha ficha');save.type='submit';save.disabled=incompatible;actions.append(save,btn('Cancelar',()=>{if(!writing&&(!changed||confirm('Descartar alterações não salvas?')))dialog.close()}));if(size&&!incompatible)actions.append(btn('Restaurar original',()=>{if(confirm('Restaurar o grid original?')){d=copy(initial);changed=true;draw()}}));
  if(record)actions.append(btn('Excluir da ficha',async()=>{if(writing||!confirm('Excluir este equipamento?'))return;writing=true;save.disabled=true;try{const {data,error}=await client.from(TABLE).delete().eq('owner_id',thisUser).eq('item_id',record.item_id).eq('updated_at',record.updated_at).select('item_id');if(error)throw error;if(!data?.length)throw Error('O item mudou em outro dispositivo. Sincronize.');if(epoch!==thisEpoch)return;items.delete(record.item_id);dialog.close();sheetMsg('Equipamento removido.');renderList()}catch(e){status.textContent=errText(e)}finally{writing=false;save.disabled=incompatible}}));
  form.append(status,actions);root.append(form);draw();
