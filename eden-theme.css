@@ -126,3 +126,11 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-player .protection-preview>.pf-cell,.eden-arsenal .protection-grid>.cell{
  height:auto;max-height:none;align-self:start;aspect-ratio:1;
 }
+
+/* A mira acompanha o ponteiro sem alterar a geometria das casas. */
+.eden-aim-grid .cell{cursor:crosshair;position:relative}
+.eden-aim-grid .eden-atk-damage{pointer-events:none}
+.eden-aim-center{position:relative}
+.eden-aim-center::before{content:"";position:absolute;inset:2px;border:1px dashed #f4dc91;border-radius:2px;pointer-events:none;z-index:2}
+.eden-aim-locked .eden-aim-center::before{border:2px solid #f4dc91}
+.eden-aim-invalid .eden-atk-hit,.eden-aim-invalid .mesa-hit{outline:1px dashed #f1b779!important;outline-offset:-2px;opacity:.68}
