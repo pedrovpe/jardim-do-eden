@@ -96,3 +96,33 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
  .eden-player #cards:has(>.card:nth-child(4)) .pv{margin:4px 0 3px}
  .eden-player #cards:has(>.card:nth-child(4)) .bar{margin-bottom:5px}
 }
+
+/* Stable board geometry on every page, including separate bestiary previews. */
+.eden-master .previewgrid,.eden-master .mini{
+ grid-template-columns:repeat(9,minmax(0,1fr));
+ grid-template-rows:repeat(9,minmax(0,1fr));
+ aspect-ratio:1;min-width:0;min-height:0;
+ align-items:stretch;justify-items:stretch;
+}
+.eden-master .previewgrid{width:100%;box-sizing:border-box}
+.eden-master .previewgrid>span,.eden-master .mini>i,
+.eden-tree .minigrid>span,.eden-tree .calc-grid>button,.eden-tree .mc-grid>span{
+ box-sizing:border-box;width:100%;height:100%;aspect-ratio:1;
+ min-width:0;min-height:0;max-width:100%;max-height:100%;
+ padding:0;overflow:hidden;white-space:nowrap;line-height:1;
+ display:grid;place-items:center;font-variant-numeric:tabular-nums;
+}
+.eden-master .previewgrid>span{font-size:clamp(8px,3vw,13px)}
+.eden-master .grid>.cell,.eden-player .grid>.cell,
+.eden-player .pf-grid>.pf-cell,.eden-arsenal .grid>.cell{white-space:nowrap}
+.eden-tree .magic-card .mc-grid{align-self:flex-start}
+/* Rectangular protection molds: each row derives its height from the square
+   cells, so even the gap between rows cannot distort their proportions.
+   Column count remains the one set by the original mold. */
+.eden-player .pf-grid.protection-preview,.eden-arsenal .grid.protection-grid{
+ grid-template-rows:none!important;grid-auto-rows:auto;
+ aspect-ratio:auto!important;height:auto;align-content:start;align-self:flex-start;
+}
+.eden-player .protection-preview>.pf-cell,.eden-arsenal .protection-grid>.cell{
+ height:auto;max-height:none;align-self:start;aspect-ratio:1;
+}
