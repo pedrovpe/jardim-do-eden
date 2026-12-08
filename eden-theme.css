@@ -86,3 +86,13 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
  .eden-player #cards:has(>.card:nth-child(2)) .eden-atk-damage{font-size:7px;right:0;padding:0}
  .eden-player #cards:has(>.card:nth-child(2)) .cell.special{box-shadow:inset 0 0 0 1px #e9bd57}
 }
+
+@media(max-width:640px){
+ .eden-player #cards:has(>.card:nth-child(4)){gap:6px}
+ .eden-player #cards:has(>.card:nth-child(4))>.card{padding:7px 9px}
+ .eden-player #cards:has(>.card:nth-child(4))>.card:last-child:nth-child(odd){width:calc((100% - 6px)/2)}
+ .eden-player #cards:has(>.card:nth-child(4)) .identity{min-height:31px}
+ .eden-player #cards:has(>.card:nth-child(4)) .player-target-attack{margin:4px 0;min-height:32px;padding:6px 3px}
+ .eden-player #cards:has(>.card:nth-child(4)) .pv{margin:4px 0 3px}
+ .eden-player #cards:has(>.card:nth-child(4)) .bar{margin-bottom:5px}
+}
