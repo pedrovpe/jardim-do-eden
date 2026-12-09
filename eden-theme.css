@@ -134,3 +134,22 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-aim-center::before{content:"";position:absolute;inset:2px;border:1px dashed #f4dc91;border-radius:2px;pointer-events:none;z-index:2}
 .eden-aim-locked .eden-aim-center::before{border:2px solid #f4dc91}
 .eden-aim-invalid .eden-atk-hit,.eden-aim-invalid .mesa-hit{outline:1px dashed #f1b779!important;outline-offset:-2px;opacity:.68}
+
+/* Initiative strip — compact, shared and independent of life grids. */
+.eden-refined .initiative-panel{background:#222820;border:1px solid #505946;border-radius:10px;padding:12px;margin:10px 0 14px;min-width:0}
+.eden-refined .initiative-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-bottom:9px}
+.eden-refined .initiative-head h2{font-family:Georgia,serif;font-size:18px;color:#d2b477;margin:0}
+.eden-refined .initiative-head>span,.eden-refined .initiative-empty{font-size:11px;color:#b8b9ad;margin:0}
+.eden-refined .initiative-list{display:flex;gap:7px;overflow-x:auto;align-items:stretch;min-width:0;padding:2px 1px 6px;scrollbar-width:thin}
+.eden-refined .initiative-chip{display:inline-flex;align-items:center;gap:6px;flex:none;max-width:280px;padding:7px 9px;border:1px solid;border-radius:7px;font-size:12px;font-weight:600;line-height:1.2}
+.eden-refined .initiative-monster{background:#40392b;border-color:#9b8050;color:#f1d69a}
+.eden-refined .initiative-player{background:#263e49;border-color:#608fa6;color:#c7e9fa}
+.eden-refined .initiative-number{font-size:10px;opacity:.8;font-variant-numeric:tabular-nums}
+.eden-refined .initiative-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.eden-refined .initiative-chip[draggable=true]{cursor:grab}
+.eden-refined .initiative-dragging{opacity:.5;cursor:grabbing}
+.eden-refined .initiative-drop{outline:2px dashed #f4dc91;outline-offset:-2px}
+.eden-refined .initiative-move{display:inline-flex;gap:2px;flex:none}
+.eden-refined .initiative-move button{padding:0;width:25px;height:25px;line-height:1;font-size:19px;color:inherit;border:1px solid #ffffff30;background:#0002;border-radius:5px}
+.eden-refined .initiative-move button:disabled{opacity:.25;cursor:default}
+@media(max-width:640px){.eden-refined .initiative-panel{padding:8px;margin:8px 0}.eden-refined .initiative-list{gap:5px}.eden-refined .initiative-chip{padding:5px 7px;font-size:11px;max-width:220px}.eden-refined .initiative-head h2{font-size:16px}.eden-refined .initiative-move button{width:28px;height:28px}}
