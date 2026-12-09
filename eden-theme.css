@@ -243,14 +243,44 @@ body.eden-refined.paragon-embedded main{padding:12px;max-width:none}
 .eden-player .profile-stats button:disabled{opacity:.48}
 @media(max-width:400px){.eden-player .profile-stats{padding:9px}.eden-player .profile-metric{padding:7px}.eden-player .profile-mana-controls{gap:3px}.eden-player .profile-mana-controls button{min-width:23px;width:25px}.eden-player .profile-mana-controls strong{font-size:11px}}
 
-/* Ficha: vida à esquerda, atributos à direita quando houver espaço. */
-.eden-player #healthCards>.own-health-card{grid-column:1/-1;min-width:0;position:relative;display:flex;flex-direction:column;gap:14px}
-.eden-player .own-health-content{display:flex;flex-direction:column;gap:10px;min-width:0}
-.eden-player .own-health-card>.profile-stats{margin-top:0;box-sizing:border-box}
-.eden-player .own-health-card.has-initiative-number>.own-health-content>h2{padding-right:38px}
+/* Ficha: largura própria, independente do limite dos cartões de combate. */
+.eden-player #healthCards,.eden-player #healthCards:has(>.card:only-child){
+ width:100%;max-width:1040px;margin:14px auto 0;
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));justify-content:stretch;align-items:start
+}
+.eden-player #healthCards>.own-health-card{
+ grid-column:1/-1;min-width:0;width:100%;position:relative;
+ display:flex;flex-direction:column;gap:16px;padding:16px
+}
+.eden-player .own-health-content{display:flex;flex-direction:column;gap:12px;min-width:0}
+.eden-player .own-health-content>.health-grid{width:100%;max-width:400px;margin:4px auto}
+.eden-player .own-health-card>.profile-stats{margin-top:0;box-sizing:border-box;min-width:0}
+.eden-player .own-health-card.has-initiative-number>.own-health-content>h2{padding-right:40px}
+.eden-player .profile-metric>strong{font-size:clamp(16px,2.2vw,23px);white-space:normal;overflow-wrap:normal}
+.eden-player .profile-mana-controls{display:grid;grid-template-columns:28px minmax(0,1fr) 28px;text-align:center;gap:4px}
+.eden-player .profile-mana-controls strong{font-size:13px;min-width:0}
+.eden-player .profile-actions{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.eden-player .profile-actions button{min-width:0;white-space:normal}
 @media(min-width:900px){
- .eden-player #healthCards>.own-health-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:20px}
+ .eden-player #healthCards>.own-health-card{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px;padding:20px}
  .eden-player .own-health-card>.own-health-content{grid-column:1;grid-row:1}
- .eden-player .own-health-card>.profile-stats{grid-column:2;grid-row:1}
- .eden-player .own-health-card>.initiative-card-number{right:calc(50% + 12px);top:14px}
+ .eden-player .own-health-card>.profile-stats{grid-column:2;grid-row:1;padding:18px;gap:9px}
+ .eden-player .own-health-card>.initiative-card-number{right:calc(50% + 12px);top:20px}
+ .eden-player .own-health-content>.pf-row{justify-content:center}
+ .eden-player .own-health-content>.pv{font-size:28px}
+ .eden-player .profile-attribute{grid-template-columns:minmax(0,1fr) 38px 40px 38px;gap:10px}
+ .eden-player .profile-metrics{gap:10px}
+ .eden-player .profile-metric{padding:12px}
+ .eden-player .profile-metric>strong{font-size:23px}
+ .eden-player .profile-mana-controls{grid-template-columns:32px minmax(0,1fr) 32px}
+ .eden-player .profile-mana-controls button{width:32px;height:32px}
+ .eden-player .profile-mana-controls strong{font-size:15px}
+}
+@media(max-width:899px){
+ .eden-player #healthCards,.eden-player #healthCards:has(>.card:only-child){grid-template-columns:minmax(0,1fr);max-width:560px}
+}
+@media(max-width:400px){
+ .eden-player #healthCards>.own-health-card{padding:10px}
+ .eden-player .profile-mana-controls{grid-template-columns:25px minmax(0,1fr) 25px;gap:2px}
+ .eden-player .profile-mana-controls strong{font-size:11px}
 }
