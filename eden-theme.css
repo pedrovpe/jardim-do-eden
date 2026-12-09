@@ -153,3 +153,19 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-refined .initiative-move button{padding:0;width:25px;height:25px;line-height:1;font-size:19px;color:inherit;border:1px solid #ffffff30;background:#0002;border-radius:5px}
 .eden-refined .initiative-move button:disabled{opacity:.25;cursor:default}
 @media(max-width:640px){.eden-refined .initiative-panel{padding:8px;margin:8px 0}.eden-refined .initiative-list{gap:5px}.eden-refined .initiative-chip{padding:5px 7px;font-size:11px;max-width:220px}.eden-refined .initiative-head h2{font-size:16px}.eden-refined .initiative-move button{width:28px;height:28px}}
+
+/* Individual initiative positions occupy only the header, never the life grid. */
+.eden-refined .has-initiative-number{position:relative}
+.eden-refined .initiative-card-number{position:absolute;top:14px;right:14px;display:grid;place-items:center;box-sizing:border-box;width:32px;height:32px;border:1px solid;border-radius:5px;font-size:16px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;pointer-events:none}
+.eden-refined .initiative-card-number.initiative-monster{background:#40392b;border-color:#b89a61;color:#f1d69a}
+.eden-refined .initiative-card-number.initiative-player{background:#263e49;border-color:#608fa6;color:#c7e9fa}
+.eden-refined .has-initiative-number>.identity,.eden-refined .has-initiative-number>h2,.eden-refined .master-player-card.has-initiative-number>.subtle:first-of-type{padding-right:40px;min-width:0;overflow-wrap:anywhere}
+.eden-refined .has-initiative-number>.identity>div{min-width:0}
+.eden-master .bestiary-add-status{color:#a7c59a;font-size:12px;margin:6px 0;min-height:1.3em}
+.eden-master .bestiary-add-status:empty{display:none}
+@media(max-width:640px){
+ .eden-refined .initiative-card-number{top:9px;right:9px;width:25px;height:25px;font-size:13px}
+ .eden-refined .has-initiative-number>.identity,.eden-refined .has-initiative-number>h2,.eden-refined .master-player-card.has-initiative-number>.subtle:first-of-type{padding-right:29px}
+ .eden-player #cards:has(>.card:nth-child(2)) .initiative-card-number{top:6px;right:6px;width:20px;height:20px;font-size:11px}
+ .eden-player #cards:has(>.card:nth-child(2)) .has-initiative-number>.identity{padding-right:22px}
+}
