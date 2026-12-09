@@ -355,10 +355,10 @@ begin
 end $$;
 -- Joining the room and selecting its character are distinct steps.
 create or replace function public.eden_health_join(p_room uuid) returns boolean
-language plpgsql security definer set search_path='' as $
+language plpgsql security definer set search_path='' as $$
 begin
  return exists(select 1 from public.eden_health_presence p join public.eden_characters c on c.id=p.character_id and c.owner_id=p.owner_id join eden_private.rooms r on r.id=p.room_id and r.world_id=c.world_id where p.owner_id=auth.uid() and p.room_id=p_room and r.expires_at>now());
-end $;
+end $$;
 -- Disable obsolete account-wide writes; the new client always passes a character ID.
 revoke all on function public.eden_health_save(jsonb,jsonb,bigint),public.eden_health_save_v2(jsonb,jsonb,bigint,jsonb,uuid),public.eden_attack_player(uuid,text,boolean,text,integer),public.eden_attack_resolve_player(uuid,uuid,boolean) from public,anon,authenticated;
 revoke all on function public.eden_character_health_save(uuid,jsonb,jsonb,bigint,jsonb,uuid),public.eden_character_attack_player(uuid,uuid,text,boolean,text,integer),public.eden_character_attack_resolve(uuid,uuid,uuid,boolean) from public,anon,authenticated;
