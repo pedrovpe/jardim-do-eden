@@ -212,3 +212,7 @@ body.eden-refined.paragon-embedded main{padding:12px;max-width:none}
 .paragon-embedded .paragon-corner,.paragon-embedded .catalog-navigation{display:none!important}
 .paragon-embedded .catalog-heading{display:none}
 @media(max-width:640px){.eden-player .pf-tabs{flex-wrap:wrap}.eden-player .pf-tabs button{flex:1 1 28%;white-space:normal;min-width:0;padding:9px 5px}.eden-refined .room-catalog-frame{height:max(520px,75dvh)}body.eden-refined.paragon-embedded main{padding:8px}}
+
+/* Compact UI: empty feedback slots must not reserve space. */
+.eden-refined .status:empty,.eden-refined .selection-status:empty,.eden-refined .pf-small:empty,.eden-refined .eden-atk-note:empty,.eden-refined .calc-note:empty,.eden-refined #sheetSub:empty,.eden-refined .detail:empty,.eden-refined .note:empty{display:none!important;margin:0;padding:0;min-height:0}
+.eden-refined .initiative-head{margin-bottom:6px}
