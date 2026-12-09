@@ -235,7 +235,7 @@ setInterval(sync,1000);sync();
   P.rememberRole(u,'mestre',p);
   const logout=async()=>{try{R.forget(u,p,'mestre');const {error}=await client.auth.signOut({scope:'local'});if(error)throw error;location.replace('./index.html?escolher=1')}catch(e){alert(R.message(e))}};
   document.getElementById('masterGateLogout').hidden=false;document.getElementById('masterGateLogout').onclick=logout;document.getElementById('masterLogout').onclick=logout;
-  client.auth.onAuthStateChange(event=>{if(event==='SIGNED_OUT'){app.hidden=true;app.inert=true;location.replace('./index.html?escolher=1')}});
+  client.auth.onAuthStateChange((event,session)=>{if(event==='SIGNED_OUT'||(session?.user&&session.user.id!==u.id)){app.hidden=true;app.inert=true;location.replace('./index.html?escolher=1')}});
   document.getElementById('masterAccount').textContent='@'+String(u.email||'').split('@')[0];
   let opening=false;
   async function enterRoom(r){if(!R.valid(r)||!window.EdenOnline.uuid.test(r.owner||''))throw Error('Sala indisponível.');window.EdenRoomContext={user:u,project:p,room:r};R.remember(u,p,'mestre',r.room);document.getElementById('masterNamedInfo').textContent=r.name+' · '+R.worlds[r.world].name+' · '+r.limit+' jogadores';forms.hidden=true;status.textContent='Carregando ferramentas…';for(const tag of [...document.querySelectorAll('script[type="text/eden-master"]')]){const script=document.createElement('script');if(tag.dataset.src){await new Promise((resolve,reject)=>{script.src=tag.dataset.src;script.onload=resolve;script.onerror=()=>reject(Error('Falha ao carregar '+tag.dataset.src));document.body.append(script)})}else{script.textContent=tag.textContent;document.body.append(script)}}app.hidden=false;app.inert=false;gate.hidden=true;}
