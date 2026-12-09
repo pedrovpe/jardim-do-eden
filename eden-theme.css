@@ -1,11 +1,11 @@
-/* Jardim do Éden — refinamento de interface, sem mudanças nas regras. */
-:root{--eden-bg:#171b17;--eden-panel:#20261f;--eden-border:#424b3d;--eden-gold:#d2b477;--eden-text:#eee9dc;--eden-muted:#b8b9ad}
-body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--eden-bg) 62%);background-attachment:fixed;line-height:1.45}
+/* Paragon — azul-marinho, branco e dourado. Cores de combate preservadas. */
+:root{--eden-bg:#0b192e;--eden-panel:#132641;--eden-border:#365372;--eden-gold:#e6bf70;--eden-text:#f7faff;--eden-muted:#c1d0e4}
+body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#24466f 0%,var(--eden-bg) 62%);background-attachment:fixed;line-height:1.45}
 .eden-refined main{padding-top:20px}
 .eden-refined header h1{font-size:clamp(27px,4vw,36px);letter-spacing:-.025em;margin:5px 0}
 .eden-refined header .brand{font-size:10px;letter-spacing:.16em}
 .eden-refined button:not(.cell):not(.pf-cell),.eden-refined .tree-nav,.eden-refined .player-actions a{border-radius:7px;transition:background-color .12s,border-color .12s}
-.eden-refined button:not(.cell):not(.pf-cell):hover:not(:disabled){border-color:#b59b67}
+.eden-refined button:not(.cell):not(.pf-cell):hover:not(:disabled){border-color:#d5ad5c}
 .eden-refined button:focus-visible,.eden-refined a:focus-visible,.eden-refined summary:focus-visible{outline:2px solid var(--eden-gold);outline-offset:3px}
 .eden-refined .panel,.eden-player .card{background:var(--eden-panel);border-color:var(--eden-border);box-shadow:0 4px 14px #0002;border-radius:12px}
 /* All 9×9 boards use fixed equal tracks. Arsenal molds keep their own inline dimensions. */
@@ -23,11 +23,11 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-player .top{padding-bottom:12px;gap:10px}
 .eden-player .player-actions{gap:6px}
 .eden-player .player-actions a,.eden-player .pf-account button{font-size:12px;padding:7px 10px}
-.eden-player .pf-tabs{margin:12px 0 0;padding:5px;border:1px solid var(--eden-border);background:#191e19;border-radius:10px;gap:4px}
+.eden-player .pf-tabs{margin:12px 0 0;padding:5px;border:1px solid var(--eden-border);background:#0d1c32;border-radius:10px;gap:4px}
 .eden-player .pf-tabs button{background:transparent;border-color:transparent;font-weight:600;padding:10px 8px}
-.eden-player .pf-tabs [aria-selected=true]{background:#3b382c;border-color:#8c7853;color:#f0dba9}
+.eden-player .pf-tabs [aria-selected=true]{background:#293e5c;border-color:#8c7853;color:#f0dba9}
 .eden-player #roomConnection{margin:10px 0 12px;font-size:12px;min-height:0;overflow-wrap:anywhere}
-.eden-player .room-settings{background:#1c211b;border:1px solid var(--eden-border);border-radius:9px;padding:10px 12px;margin:10px 0}
+.eden-player .room-settings{background:#0d1c32;border:1px solid var(--eden-border);border-radius:9px;padding:10px 12px;margin:10px 0}
 .eden-player .room-settings summary,.eden-refined .eden-secondary-tools summary,.eden-refined .eden-help summary{cursor:pointer;color:var(--eden-gold);font-size:13px;font-weight:600}
 .eden-player .room-settings .pf-room{margin-top:12px}
 .eden-player .room-settings #status{font-size:12px;margin-top:8px}
@@ -35,14 +35,14 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-player #cards:has(>.card:only-child){grid-template-columns:minmax(0,400px);justify-content:start}
 .eden-player #cards .card{padding:14px}
 .eden-player #cards .identity h2{font-size:20px;overflow-wrap:anywhere}
-.eden-player #cards .player-target-attack{background:#d0b57e;border-color:#e2c99a;color:#24231a;margin:10px 0 8px;font-size:13px}
+.eden-player #cards .player-target-attack{background:#e6bf70;border-color:#f4d994;color:#102038;margin:10px 0 8px;font-size:13px}
 .eden-player #cards .pv{font-size:22px;margin:8px 0 5px}
 .eden-player #cards .bar{margin-bottom:11px;height:5px}
 .eden-player .pf-sheet-head{margin-top:16px}
 .eden-player .pf-sheet-head h2{font-size:26px}
-.eden-player .pf-controls{background:#1b201a;padding:10px;border:1px solid var(--eden-border);border-radius:10px}
+.eden-player .pf-controls{background:#0d1c32;padding:10px;border:1px solid var(--eden-border);border-radius:10px}
 .eden-player .pf-warning{margin:10px 0 12px;padding:9px 12px;font-size:12px}
-.eden-player .pf-card,.eden-arsenal .card{background:#eee3c7;border-radius:10px;box-shadow:0 3px 10px #0002}
+.eden-player .pf-card,.eden-arsenal .card{background:#f8fbff;border-radius:10px;box-shadow:0 3px 10px #0002}
 .eden-player .health-card .grid{max-width:400px}
 .eden-player .eden-atk-pending{margin:8px 0}
 .eden-refined .eden-atk-dialog{box-shadow:0 20px 60px #0008}
@@ -61,8 +61,8 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-master #masterAttackRequests h2{font-size:18px;margin:0 0 8px}
 .eden-master #masterAttackRequests .note{font-size:12px;margin:6px 0}
 .eden-master .mesa-main,.eden-master .online-box{margin:10px 0;padding:12px 15px}
-.eden-arsenal nav a{background:#252c24;border:1px solid var(--eden-border);border-radius:7px;text-decoration:none;padding:7px 11px;font-size:13px}
-.eden-arsenal .filters{padding:10px;background:#1c211b;border:1px solid var(--eden-border);border-radius:10px}
+.eden-arsenal nav a{background:#1a304f;border:1px solid var(--eden-border);border-radius:7px;text-decoration:none;padding:7px 11px;font-size:13px}
+.eden-arsenal .filters{padding:10px;background:#0d1c32;border:1px solid var(--eden-border);border-radius:10px}
 .eden-tree .top{padding-bottom:12px;margin-bottom:12px}
 @media(max-width:640px){.eden-refined main{padding:12px 10px 22px}.eden-player .pf-tabs{flex-wrap:nowrap}.eden-player .pf-tabs button{flex:1 1 0;min-width:0;font-size:12px;padding:10px 3px}.eden-player .pf-tabs button{white-space:nowrap}.eden-player #cards,.eden-player #cards:has(>.card:only-child){grid-template-columns:minmax(0,1fr)}.eden-player .pf-room button{width:auto;flex:1}.eden-player .pf-controls{padding:8px}.eden-player #arsenalControls select{min-width:min(130px,100%)}.eden-master .battle-tools{padding:12px}.eden-master .battle-summary span{font-size:11px}.eden-master .tabs button{min-width:100px}.eden-refined .eden-atk-dialog{padding:12px;max-height:92dvh}}
 @media(max-width:350px){.eden-player .pf-tabs{flex-wrap:wrap}.eden-player .pf-tabs button{flex-basis:45%}}
@@ -136,13 +136,13 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 .eden-aim-invalid .eden-atk-hit,.eden-aim-invalid .mesa-hit{outline:1px dashed #f1b779!important;outline-offset:-2px;opacity:.68}
 
 /* Initiative strip — compact, shared and independent of life grids. */
-.eden-refined .initiative-panel{background:#222820;border:1px solid #505946;border-radius:10px;padding:12px;margin:10px 0 14px;min-width:0}
+.eden-refined .initiative-panel{background:#162b47;border:1px solid #405e7f;border-radius:10px;padding:12px;margin:10px 0 14px;min-width:0}
 .eden-refined .initiative-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-bottom:9px}
-.eden-refined .initiative-head h2{font-family:Georgia,serif;font-size:18px;color:#d2b477;margin:0}
-.eden-refined .initiative-head>span,.eden-refined .initiative-empty{font-size:11px;color:#b8b9ad;margin:0}
+.eden-refined .initiative-head h2{font-family:Georgia,serif;font-size:18px;color:#e6bf70;margin:0}
+.eden-refined .initiative-head>span,.eden-refined .initiative-empty{font-size:11px;color:#c1d0e4;margin:0}
 .eden-refined .initiative-list{display:flex;gap:7px;overflow-x:auto;align-items:stretch;min-width:0;padding:2px 1px 6px;scrollbar-width:thin}
 .eden-refined .initiative-chip{display:inline-flex;align-items:center;gap:6px;flex:none;max-width:280px;padding:7px 9px;border:1px solid;border-radius:7px;font-size:12px;font-weight:600;line-height:1.2}
-.eden-refined .initiative-monster{background:#40392b;border-color:#9b8050;color:#f1d69a}
+.eden-refined .initiative-monster{background:#453821;border-color:#9b8050;color:#f1d69a}
 .eden-refined .initiative-player{background:#263e49;border-color:#608fa6;color:#c7e9fa}
 .eden-refined .initiative-number{font-size:10px;opacity:.8;font-variant-numeric:tabular-nums}
 .eden-refined .initiative-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
@@ -157,7 +157,7 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 /* Individual initiative positions occupy only the header, never the life grid. */
 .eden-refined .has-initiative-number{position:relative}
 .eden-refined .initiative-card-number{position:absolute;top:14px;right:14px;display:grid;place-items:center;box-sizing:border-box;width:32px;height:32px;border:1px solid;border-radius:5px;font-size:16px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums;pointer-events:none}
-.eden-refined .initiative-card-number.initiative-monster{background:#40392b;border-color:#b89a61;color:#f1d69a}
+.eden-refined .initiative-card-number.initiative-monster{background:#453821;border-color:#b89a61;color:#f1d69a}
 .eden-refined .initiative-card-number.initiative-player{background:#263e49;border-color:#608fa6;color:#c7e9fa}
 .eden-refined .has-initiative-number>.identity,.eden-refined .has-initiative-number>h2,.eden-refined .master-player-card.has-initiative-number>.subtle:first-of-type{padding-right:40px;min-width:0;overflow-wrap:anywhere}
 .eden-refined .has-initiative-number>.identity>div{min-width:0}
@@ -173,13 +173,22 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#2b3529 0%,var(--
 /* Character chooser — a single responsive row per character. */
 .eden-player .character-entry{max-width:650px}
 .eden-player .character-list{display:grid;gap:8px;margin:16px 0}
-.eden-player .character-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:12px;align-items:center;text-align:left;width:100%;padding:10px;border:1px solid #596052;background:#222b23;border-radius:9px;color:#eee9dc;cursor:pointer}
-.eden-player .character-row:hover{background:#303a2e;border-color:#d2b477}
-.eden-player .character-avatar{width:44px;height:44px;border:1px solid #68725e;border-radius:50%;display:grid;place-items:center;color:#a7b09f;background:#181e18}
+.eden-player .character-row{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:12px;align-items:center;text-align:left;width:100%;padding:10px;border:1px solid #496785;background:#192f4c;border-radius:9px;color:#f7faff;cursor:pointer}
+.eden-player .character-row:hover{background:#24466f;border-color:#e6bf70}
+.eden-player .character-avatar{width:44px;height:44px;border:1px solid #537292;border-radius:50%;display:grid;place-items:center;color:#b6c9e0;background:#0b192e}
 .eden-player .character-avatar svg{width:23px;height:23px}
-.eden-player .character-name{min-width:0;overflow-wrap:anywhere;font-size:15px;color:#eee9dc}
-.eden-player .character-level{color:#d2b477;white-space:nowrap;font-size:12px}
+.eden-player .character-name{min-width:0;overflow-wrap:anywhere;font-size:15px;color:#f7faff}
+.eden-player .character-level{color:#e6bf70;white-space:nowrap;font-size:12px}
 .eden-player .character-hp{color:#ff9a92;white-space:nowrap;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
 .eden-player .character-entry #newCharacter,.eden-player .character-entry #characterLeave{width:100%;margin-top:10px}
 .eden-player .character-entry #characterForm{margin-top:10px}
 @media(max-width:400px){.eden-player .character-row{grid-template-columns:34px minmax(0,1fr) auto auto;gap:7px;padding:8px}.eden-player .character-avatar{width:34px;height:34px}.eden-player .character-avatar svg{width:18px;height:18px}.eden-player .character-name{font-size:13px}.eden-player .character-level,.eden-player .character-hp{font-size:11px}}
+
+/* Paragon: shared color tokens and readable white equipment cards. */
+:root{color-scheme:dark;--paragon-navy:#081426;--paragon-blue:#132641;--paragon-white:#f8fbff;--paragon-gold:#e6bf70}
+.eden-refined{color:#f7faff}
+.eden-player .pf-card,.eden-arsenal .card,.eden-tree .magic-card{color-scheme:light}
+.eden-master .primary,.eden-player .pf-primary,.eden-player #cards .player-target-attack{color:#102038;background:#e6bf70;border-color:#f4d994}
+.eden-master .primary:hover:not(:disabled),.eden-player .pf-primary:hover:not(:disabled){background:#f5d994}
+.eden-player .pf-card .pf-cell:not(.hit):not(.protection-hit){color:#203957}
+.eden-tree .magic-card .mc-grid span:not(.hit),.eden-arsenal .card .cell:not(.hit):not(.protection-hit){color:#203957}
