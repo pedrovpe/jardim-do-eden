@@ -48,7 +48,7 @@ declare u uuid:=auth.uid(); w text; result jsonb;
 begin
  select r.world_id into w from eden_private.rooms r join public.eden_health_presence p on p.room_id=r.id where p.owner_id=u and r.id=p_room and r.expires_at>now();
  if w is null then raise exception 'Entre na sala primeiro'; end if;
- select coalesce(jsonb_agg(jsonb_build_object('id',c.id,'name',c.name,'level',c.level,'current',coalesce((select sum(v::text::numeric) from jsonb_array_elements(h.current_grid) v),0),'max',coalesce((select sum(v::text::numeric) from jsonb_array_elements(h.max_grid) v),0)) order by c.created_at,c.id),'[]'::jsonb) into result
+ select coalesce(jsonb_agg(jsonb_build_object('id',c.id,'name',c.name,'level',c.level,'current',coalesce((select sum((v.value::text)::numeric) from jsonb_array_elements(h.current_grid) as v(value)),0),'max',coalesce((select sum((v.value::text)::numeric) from jsonb_array_elements(h.max_grid) as v(value)),0)) order by c.created_at,c.id),'[]'::jsonb) into result
  from public.eden_characters c left join public.eden_player_health h on h.character_id=c.id where c.owner_id=u and c.world_id=w;
  return result;
 end $$;
@@ -113,6 +113,11 @@ begin
  -- Capacity is enforced under the room row lock, not merely in the interface.
  select count(*) into n from public.eden_health_presence where room_id=r.id and owner_id<>u;
  if n>=r.player_limit then return jsonb_build_object('error','Sala cheia'); end if;
+ -- Retire pending proposals from the character previously used by this account.
+ perform 1 from public.eden_health_presence where owner_id=u for update;
+ update eden_private.attack_requests a set status='rejected',resolved_at=now()
+ where a.status='pending' and exists(select 1 from public.eden_health_presence p
+ where p.owner_id=u and p.room_id=a.room_id and ((a.direction='player' and a.actor_id=p.character_id::text) or (a.direction='monster' and a.target_id=p.character_id::text)));
  insert into public.eden_health_presence(owner_id,room_id) values(u,r.id)
  on conflict(owner_id) do update set room_id=excluded.room_id,joined_at=now(),character_id=null;
  update eden_private.room_join_attempts set attempts=0 where user_id=u;
@@ -348,6 +353,12 @@ begin
  update eden_private.attack_requests set status=case when p_accept then 'accepted' else 'rejected' end,resolved_at=now() where id=p_id;
  return true;
 end $$;
+-- Joining the room and selecting its character are distinct steps.
+create or replace function public.eden_health_join(p_room uuid) returns boolean
+language plpgsql security definer set search_path='' as $
+begin
+ return exists(select 1 from public.eden_health_presence p join public.eden_characters c on c.id=p.character_id and c.owner_id=p.owner_id join eden_private.rooms r on r.id=p.room_id and r.world_id=c.world_id where p.owner_id=auth.uid() and p.room_id=p_room and r.expires_at>now());
+end $;
 -- Disable obsolete account-wide writes; the new client always passes a character ID.
 revoke all on function public.eden_health_save(jsonb,jsonb,bigint),public.eden_health_save_v2(jsonb,jsonb,bigint,jsonb,uuid),public.eden_attack_player(uuid,text,boolean,text,integer),public.eden_attack_resolve_player(uuid,uuid,boolean) from public,anon,authenticated;
 revoke all on function public.eden_character_health_save(uuid,jsonb,jsonb,bigint,jsonb,uuid),public.eden_character_attack_player(uuid,uuid,text,boolean,text,integer),public.eden_character_attack_resolve(uuid,uuid,uuid,boolean) from public,anon,authenticated;
