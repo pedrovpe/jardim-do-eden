@@ -192,3 +192,12 @@ body.eden-refined{background:radial-gradient(ellipse at 50% 0%,#24466f 0%,var(--
 .eden-master .primary:hover:not(:disabled),.eden-player .pf-primary:hover:not(:disabled){background:#f5d994}
 .eden-player .pf-card .pf-cell:not(.hit):not(.protection-hit){color:#203957}
 .eden-tree .magic-card .mc-grid span:not(.hit),.eden-arsenal .card .cell:not(.hit):not(.protection-hit){color:#203957}
+
+/* Persistent Paragon mark. Reserve a dedicated strip on narrow viewports;
+   wide screens have room for a small mark in the outer gutter. */
+body.eden-refined{padding-bottom:calc(34px + env(safe-area-inset-bottom,0px))}
+.paragon-corner{position:fixed;bottom:0;right:0;width:100%;height:calc(30px + env(safe-area-inset-bottom,0px));padding:3px 12px calc(3px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:flex-end;gap:6px;background:#081426;border-top:1px solid #365372;color:#e6bf70;pointer-events:none;z-index:5;user-select:none;box-sizing:border-box}
+.paragon-corner img{display:block;width:22px;height:22px;object-fit:contain}
+.paragon-corner span{font:600 9px/1 system-ui,sans-serif;letter-spacing:.18em}
+@media(min-width:1500px){body.eden-refined{padding-bottom:0}.paragon-corner{width:74px;height:82px;bottom:12px;right:12px;flex-direction:column;justify-content:center;gap:4px;padding:5px;border:0;background:transparent}.paragon-corner img{width:40px;height:40px}.paragon-corner span{font-size:9px}}
+@media print{.paragon-corner{display:none}body.eden-refined{padding-bottom:0}}
