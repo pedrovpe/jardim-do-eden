@@ -1,6 +1,6 @@
 /* Catálogo permanente do mestre; a chave privada não faz parte do link dos jogadores. */
 window.EdenMonsterCatalog=({getConfig,getRoom,getSpecies,getOfficial})=>{
-const A=window.EdenAttackUI,L='eden-monster-attack-patterns-v1',K='eden-monster-catalog-key-v1:';
+const A=window.EdenAttackUI,scope=window.EdenRoomContext?.user?.id||'',L='eden-monster-attack-patterns-v1'+(scope?':'+scope:''),K='eden-monster-catalog-key-v1:'+(scope?scope+':':'');
 const el=A.el,button=A.button,clone=x=>JSON.parse(JSON.stringify(x)),id=()=>crypto.randomUUID();
 let catalog={},revision=0,connected=false,busy=false,context='',secret='',cfg=null,notice='Conecte o catálogo privado para salvar na nuvem.';
 const listeners=new Set();
