@@ -94,17 +94,17 @@ revoke all on function public.eden_character_list(uuid),public.eden_character_cr
 grant execute on function public.eden_character_list(uuid),public.eden_character_create(uuid,text),public.eden_character_select(uuid,uuid) to authenticated;
 create or replace function public.eden_room_join_named(p_name text,p_password text)
 returns jsonb language plpgsql security definer set search_path='' as $$
-declare u uuid:=auth.uid(); r eden_private.rooms; a eden_private.room_join_attempts; n integer;
+declare u uuid:=auth.uid(); r eden_private.rooms; attempt_record eden_private.room_join_attempts; n integer;
 begin
  if u is null then raise exception 'Login obrigatório'; end if;
  if p_name is null or char_length(btrim(p_name)) not between 3 and 60 or p_password is null or octet_length(p_password)>72 then return jsonb_build_object('error','Nome ou senha inválidos'); end if;
  insert into eden_private.room_join_attempts(user_id) values(u) on conflict(user_id) do nothing;
- select * into a from eden_private.room_join_attempts where user_id=u for update;
- if a.window_start<=now()-interval '1 minute' then
+ select * into attempt_record from eden_private.room_join_attempts where user_id=u for update;
+ if attempt_record.window_start<=now()-interval '1 minute' then
   update eden_private.room_join_attempts set attempts=0,window_start=now() where user_id=u;
-  a.attempts:=0;
+  attempt_record.attempts:=0;
  end if;
- if a.attempts>=5 then return jsonb_build_object('error','Muitas tentativas. Aguarde um minuto.'); end if;
+ if attempt_record.attempts>=5 then return jsonb_build_object('error','Muitas tentativas. Aguarde um minuto.'); end if;
  update eden_private.room_join_attempts set attempts=attempts+1 where user_id=u;
  select * into r from eden_private.rooms where name_key=lower(btrim(p_name)) and expires_at>now() for update;
  if not found then return jsonb_build_object('error','Nome ou senha incorretos, ou sala indisponível'); end if;
@@ -115,9 +115,9 @@ begin
  if n>=r.player_limit then return jsonb_build_object('error','Sala cheia'); end if;
  -- Retire pending proposals from the character previously used by this account.
  perform 1 from public.eden_health_presence where owner_id=u for update;
- update eden_private.attack_requests a set status='rejected',resolved_at=now()
- where a.status='pending' and exists(select 1 from public.eden_health_presence p
- where p.owner_id=u and p.room_id=a.room_id and ((a.direction='player' and a.actor_id=p.character_id::text) or (a.direction='monster' and a.target_id=p.character_id::text)));
+ update eden_private.attack_requests req set status='rejected',resolved_at=now()
+ where req.status='pending' and exists(select 1 from public.eden_health_presence p
+ where p.owner_id=u and p.room_id=req.room_id and ((req.direction='player' and req.actor_id=p.character_id::text) or (req.direction='monster' and req.target_id=p.character_id::text)));
  insert into public.eden_health_presence(owner_id,room_id) values(u,r.id)
  on conflict(owner_id) do update set room_id=excluded.room_id,joined_at=now(),character_id=null;
  update eden_private.room_join_attempts set attempts=0 where user_id=u;
