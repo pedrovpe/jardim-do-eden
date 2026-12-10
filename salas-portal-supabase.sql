@@ -38,7 +38,7 @@ returns jsonb language plpgsql security definer set search_path='' as $$
 declare u uuid:=auth.uid(); r eden_private.rooms; k text:=lower(btrim(p_name));
 begin
  if u is null then raise exception 'Login obrigatório'; end if;
- if p_world is distinct from 'jardim-do-eden' then raise exception 'Universo indisponível'; end if;
+ if p_world is null or p_world not in ('jardim-do-eden','cidadela-sem-sol') then raise exception 'Universo indisponível'; end if;
  if p_name is null or char_length(btrim(p_name)) not between 3 and 60 then raise exception 'Nome: 3 a 60 caracteres'; end if;
  if p_password is null or char_length(p_password)<4 or octet_length(p_password)>72 then raise exception 'Senha: mínimo 4 caracteres e máximo 72 bytes'; end if;
  if p_limit is null or p_limit not between 1 and 20 then raise exception 'Escolha de 1 a 20 jogadores'; end if;
