@@ -1,1 +1,9912 @@
-[]
+[
+  {
+    "id": "css-rato-das-cavernas",
+    "name": "Rato das Cavernas",
+    "level": 1,
+    "category": "Fraco",
+    "hp": 4,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRlIBAABXRUJQVlA4IEYBAADQBwCdASooACwAP12Ww1kyqicjrjgLMlAriWgAuwB1bWcfnhbihlicJcgGcM3Uo7HjMsuhRFQhBu3HONyf1jYGrq+BNhXAAAD+9MlQvzXbF63NXrRl5lrZKWdUfjWSKiHVlYz5lX9KUGeb+RN/qb74zXRCSDXg81tBCDesycC4n51S9L4CpOfHXKOjhRw/ACWpplE6r9xMpQoAPQ5w8M7iyepAuY/UMWIvN6MIcoqzztYQ1IjM+dZ3RlLGMqXrCPblUGRs9hS74+Ac9oIK3E6h6etqwe7+vZigS6LUWKRR9KJo6kd4mm0ct0qxrO0js8Rh2m1XFHrVCQUuFplNUaCYtR+aDfhBXW11eZoVm5fsPp75FpTc2KFRwdyDJcR32XDXIMBXsXiWH2zL176fEQLg/OxomcB4YrOYSusbIhgkY3vwkoAAAA==",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 0,
+      "agi": 1,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 2,
+      "xp": 10,
+      "notes": "Besta / predador / enxame. Costuma atacar em grupos de 3 a 5; cada rato age e possui vida individual. Sem resistências especiais. Aproxima-se do alvo mais próximo.",
+      "inventory": "Presas e pele de rato",
+      "attackText": "Mordida · 1,2,3,4,5,6 · AGI +1 · Mesma zona · 0 Mana · 1 PV. Físico. Mordida rápida, sem efeito adicional.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 1\nBesta / predador / enxame. Costuma atacar em grupos de 3 a 5; cada rato age e possui vida individual. Sem resistências especiais. Aproxima-se do alvo mais próximo.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 1. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 2 Essências para o grupo; 10 XP por jogador (regra de progressão proposta: nível × categoria). Presas e pele de rato.\n\nMordida · 1,2,3,4,5,6 · AGI +1 · Mesma zona · 0 Mana · 1 PV. Físico. Mordida rápida, sem efeito adicional.",
+      "attacks": [
+        {
+          "name": "Mordida",
+          "roll": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attribute": "AGI +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 1,
+          "effect": "Mordida rápida, sem efeito adicional.",
+          "page": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-ramo-seco",
+    "name": "Ramo Seco",
+    "level": 1,
+    "category": "Comum",
+    "hp": 5,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAQBgCdASooACwAP12ax1syqigkKrVcAlAriWMAyvBQTTw0y0+/2hd6JjLoirMJ7px62RiXihWuC6AA/u5eHpLNdvys1n/W4hP9raYJIbPrUGbyr+MnLT4lpsiy/rmrNXzKtSdLlJcmvcjkZNfCetmBkYcpNA6a4ZGmlBY8WGHuhP+9B5oA2YN9cObFfIg00k6veSyPsE5gBHp9zNAAAA==",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 1,
+      "agi": 1,
+      "ins": 0,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Vegetal animado / emboscador. Confunde-se com galhos secos quando imóvel. Vulnerabilidade a Fogo: +1 dano em uma casa atingida, limitado aos PV restantes. Espere entre galhos e avance sobre o alvo mais próximo.",
+      "inventory": "Galhos animados e seiva tóxica",
+      "attackText": "Garras retorcidas · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 3 PV. Físico. Golpeia com três pontas de galhos.\nSeiva venenosa · 5,6 · COR +1 · Mesma zona · 0 Mana · 1 PV. Físico. Se causar dano, aplica Veneno: perde 1 PV ao fim do próximo turno. Não acumula.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 2\nVegetal animado / emboscador. Confunde-se com galhos secos quando imóvel. Vulnerabilidade a Fogo: +1 dano em uma casa atingida, limitado aos PV restantes. Espere entre galhos e avance sobre o alvo mais próximo.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 1. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Galhos animados e seiva tóxica.\n\nGarras retorcidas · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 3 PV. Físico. Golpeia com três pontas de galhos.\nSeiva venenosa · 5,6 · COR +1 · Mesma zona · 0 Mana · 1 PV. Físico. Se causar dano, aplica Veneno: perde 1 PV ao fim do próximo turno. Não acumula.",
+      "attacks": [
+        {
+          "name": "Garras retorcidas",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Golpeia com três pontas de galhos.",
+          "page": 2
+        },
+        {
+          "name": "Seiva venenosa",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 1,
+          "effect": "Se causar dano, aplica Veneno: perde 1 PV ao fim do próximo turno. Não acumula.",
+          "page": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-kobold-guerreiro",
+    "name": "Kobold Guerreiro",
+    "level": 1,
+    "category": "Fraco",
+    "hp": 4,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABQBwCdASooACwAP12cw1qyqqckKrVdUlAriWMA0BneJDAASZj6M36h8QP1GxMbRV5XVsBsuMqG14O9FEaxNzWZMqcAAP7qZSOi1ifk2SUxRp7pDPvnFQAn6JzINTWQPbkVOhtwpC9r/oJ72bSEar9slKjInCz1ux7Vq+un0fd7U76o+PxbuR3VBQXXbJlIl1tdg5pac+RWhY13imFY7/EG1zANeAQb6cZe4rDjzEbcCga6T6RFeB53PIYYR5RVG/ePWos5FMJVbUXx/VJUFTSQsV3sAAAA",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 0,
+      "agi": 1,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 2,
+      "xp": 10,
+      "notes": "Humanoide reptiliano / guerreiro. Sem resistências especiais. Patrulha em grupos de 2 a 4, prefere lutar perto de aliados.",
+      "inventory": "Lâmina curva e fragmentos de armadura",
+      "attackText": "Corte de lâmina · 1,2,3,4,5,6 · AGI +1 · Mesma zona · 0 Mana · 2 PV. Físico. Corte rápido com lâmina curva; sem efeito adicional.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 3\nHumanoide reptiliano / guerreiro. Sem resistências especiais. Patrulha em grupos de 2 a 4, prefere lutar perto de aliados.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 1. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 2 Essências para o grupo; 10 XP por jogador (regra de progressão proposta: nível × categoria). Lâmina curva e fragmentos de armadura.\n\nCorte de lâmina · 1,2,3,4,5,6 · AGI +1 · Mesma zona · 0 Mana · 2 PV. Físico. Corte rápido com lâmina curva; sem efeito adicional.",
+      "attacks": [
+        {
+          "name": "Corte de lâmina",
+          "roll": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attribute": "AGI +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Corte rápido com lâmina curva; sem efeito adicional.",
+          "page": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-kobold-mago",
+    "name": "Kobold Mago",
+    "level": 1,
+    "category": "Fraco",
+    "hp": 4,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAACQBwCdASooACwAP12cyFoyqqikKrqqqlAriWIAxcswiv3Z8cJtEmeemK5mqvuub1OnQkBMD/581s0fSYnQ+5sp3TMvwAAA/uc+3Owl4Gh7oo/I1ug+597T8lC9J5s2tU9S0ByitQ+YeDEVGjHp0plrD9tX3D3PF4lFAhq0Ont+Oz7mEfQAXUdffTHnDhWrLHlp2+v/M7IX7lY/ff2Y0KH/989NijSbq7R/9Pm1Eue0Q7R3m8660kBtvz0oge6Sc+yX1N7A3jKJAAKGcbJrxpX/e3BsKLzyzCmuVhFCWdJ36NrFWwRAPyHqw2CnhxXlTyizKwHl5aLEl5JCzj16iLz7V8Z3VpT6SXPc3y3hwpcVUQHBh/oAAAAA",
+    "facts": {
+      "guard": 7,
+      "mana": 4,
+      "manaMax": 4,
+      "cor": 0,
+      "agi": 0,
+      "ins": 1,
+      "esp": 1,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 2,
+      "xp": 10,
+      "notes": "Humanoide reptiliano / conjurador / piromante. Sem resistências especiais. Fica atrás de aliados; sem Mana usa golpe de cajado. Gasta Mana antes do teste.",
+      "inventory": "Cajado rústico e fragmento de cristal",
+      "attackText": "Golpe de cajado · 1,2 · COR 0 · Mesma zona · 0 Mana · 1 PV. Físico. Golpe curto, sem efeito adicional.\nFaísca ardente · 3,4,5,6 · ESP +1 · Até 1 zona · 2 Mana · 2 PV. Fogo. Pequena chama concentrada, sem efeito adicional.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 4\nHumanoide reptiliano / conjurador / piromante. Sem resistências especiais. Fica atrás de aliados; sem Mana usa golpe de cajado. Gasta Mana antes do teste.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 2 Essências para o grupo; 10 XP por jogador (regra de progressão proposta: nível × categoria). Cajado rústico e fragmento de cristal.\n\nGolpe de cajado · 1,2 · COR 0 · Mesma zona · 0 Mana · 1 PV. Físico. Golpe curto, sem efeito adicional.\nFaísca ardente · 3,4,5,6 · ESP +1 · Até 1 zona · 2 Mana · 2 PV. Fogo. Pequena chama concentrada, sem efeito adicional.",
+      "attacks": [
+        {
+          "name": "Golpe de cajado",
+          "roll": [
+            1,
+            2
+          ],
+          "attribute": "COR 0",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 1,
+          "effect": "Golpe curto, sem efeito adicional.",
+          "page": 4
+        },
+        {
+          "name": "Faísca ardente",
+          "roll": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "attribute": "ESP +1",
+          "range": "Até 1 zona",
+          "mana": 2,
+          "type": "Fogo",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Pequena chama concentrada, sem efeito adicional.",
+          "page": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-kobold-arqueiro",
+    "name": "Kobold Arqueiro",
+    "level": 1,
+    "category": "Fraco",
+    "hp": 4,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAAAQBwCdASooACwAP12Ww1oyqackKrVeqlAriWMAyj8xzESBnWGFEEjuixhy7w1Vjyj5ckL88GFbbYNTRkffvLqfwAD+6mTuxo/oHsHQl7I6COAw2TfSSyFJv8TW7MAeyLsyobiLwGPIczjXFdXE1bNdWSS81B+wlV02EV4BTjeT0XDhxpj22zfapBr8gWDNf/u3Nlyhiru6MORiT9brXwtyrxVfEVfa4Gu/cbNUiK05yG9GvCfvKxhGcfd1JwILNwEKfmT1YUltrSjKARtqwsIgBtLxGbxR7AAAAA==",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 0,
+      "agi": 2,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 2,
+      "xp": 10,
+      "notes": "Humanoide reptiliano / atirador. Patrulha com outros kobolds; dispara protegido por aliados ou cobertura. Prioriza alvos expostos até 2 zonas, tenta se afastar se estiver na mesma zona.",
+      "inventory": "Arco curto e aljava de flechas",
+      "attackText": "Flecha precisa · 1,2,3,4 · AGI +2 · Até 2 zonas · 0 Mana · 2 PV. Físico. Disparo certeiro, sem efeito adicional.\nTiro incômodo · 5,6 · AGI +2 · Até 2 zonas · 0 Mana · 1 PV. Físico. Se causar dano, reduz a Guarda do alvo em 1 até o fim do próximo turno. Não acumula.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 5\nHumanoide reptiliano / atirador. Patrulha com outros kobolds; dispara protegido por aliados ou cobertura. Prioriza alvos expostos até 2 zonas, tenta se afastar se estiver na mesma zona.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 2. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 2 Essências para o grupo; 10 XP por jogador (regra de progressão proposta: nível × categoria). Arco curto e aljava de flechas.\n\nFlecha precisa · 1,2,3,4 · AGI +2 · Até 2 zonas · 0 Mana · 2 PV. Físico. Disparo certeiro, sem efeito adicional.\nTiro incômodo · 5,6 · AGI +2 · Até 2 zonas · 0 Mana · 1 PV. Físico. Se causar dano, reduz a Guarda do alvo em 1 até o fim do próximo turno. Não acumula.",
+      "attacks": [
+        {
+          "name": "Flecha precisa",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "AGI +2",
+          "range": "Até 2 zonas",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Disparo certeiro, sem efeito adicional.",
+          "page": 5
+        },
+        {
+          "name": "Tiro incômodo",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "AGI +2",
+          "range": "Até 2 zonas",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 1,
+          "effect": "Se causar dano, reduz a Guarda do alvo em 1 até o fim do próximo turno. Não acumula.",
+          "page": 5
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-kobold-escudeiro",
+    "name": "Kobold Escudeiro",
+    "level": 1,
+    "category": "Fraco",
+    "hp": 5,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAAAwBwCdASooACwAP12qyV8yrKglI4sCUCuJQCDAA58O+ykN95wLpa9pRPzv5ctHbPYpgHVnmTHwm9SGU9FAwwtKegAA/u9KfA9UNHSeX7hw0OEDTcWiYXATFtrSQZF3zy4Bw3/XPfubEBghjYGleG0mmNTTE4w1dQEuxHx37xpE6LHOYGcCxeBzRxg6Q+Z0JLVT9qOk1lAA59c7DQpmqZBi7i/PZrnEhCiyP2AYw6IWht9VU19jkFpkmLa4gjM1CKpQJ0GTgkMFNz/SW7P6XYmq9VIzjj4jD9ggKbCy7j2XJK3ZVSvNg1ZZgAAAAA==",
+    "facts": {
+      "guard": 9,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 1,
+      "agi": 0,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 2,
+      "xp": 10,
+      "notes": "Humanoide reptiliano / defensor. A Guarda 9 já representa o escudo, sem proteção adicional. Permanece à frente dos aliados frágeis e protege passagens.",
+      "inventory": "Escudo e espada curta",
+      "attackText": "Corte defensivo · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 2 PV. Físico. Corte curto sem baixar o escudo; sem efeito adicional.\nPancada de escudo · 5,6 · COR +1 · Mesma zona · 0 Mana · 1 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 6\nHumanoide reptiliano / defensor. A Guarda 9 já representa o escudo, sem proteção adicional. Permanece à frente dos aliados frágeis e protege passagens.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 2 Essências para o grupo; 10 XP por jogador (regra de progressão proposta: nível × categoria). Escudo e espada curta.\n\nCorte defensivo · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 2 PV. Físico. Corte curto sem baixar o escudo; sem efeito adicional.\nPancada de escudo · 5,6 · COR +1 · Mesma zona · 0 Mana · 1 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "attacks": [
+        {
+          "name": "Corte defensivo",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Corte curto sem baixar o escudo; sem efeito adicional.",
+          "page": 6
+        },
+        {
+          "name": "Pancada de escudo",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 1,
+          "effect": "Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+          "page": 6
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-goblin-mago",
+    "name": "Goblin Mago",
+    "level": 1,
+    "category": "Comum",
+    "hp": 8,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBgCdASooACwAP12gxFsyq6ckI476UCuJYwDOsERqyhJSbUHslv4cJ1GiWy9W5wziYgp2z2LMKg/Tq9MXyAD+5wOeoM9jTnC3kMNdVnysb+XmW7kDvubjBLK+jXnbxBGIkjR0QOph6FhDABNhy9MdqdYHNhwHBr5ClgPxFUpY1NdfOhqarTAqmJU7l7gt+AMYu0gPwVWVX7bkN1BigMtTOzhIbWsjwtr2385uy1fs6o406Uc7/NpAAAA=",
+    "facts": {
+      "guard": 7,
+      "mana": 6,
+      "manaMax": 6,
+      "cor": 0,
+      "agi": 0,
+      "ins": 1,
+      "esp": 2,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Humanoide goblinoide / conjurador arcano. Sem resistências especiais. Permanece atrás de aliados. Cristal do cajado não concede bônus adicionais; gasta Mana antes do teste.",
+      "inventory": "Cajado rústico e cristal violeta",
+      "attackText": "Golpe de cajado · 1,2 · COR 0 · Mesma zona · 0 Mana · 2 PV. Físico. Golpe curto, sem efeito adicional.\nPulso arcano · 3,4,5,6 · ESP +2 · Até 2 zonas · 2 Mana · 3 PV. Arcano. Rajada de essência violeta sem efeito adicional.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 7\nHumanoide goblinoide / conjurador arcano. Sem resistências especiais. Permanece atrás de aliados. Cristal do cajado não concede bônus adicionais; gasta Mana antes do teste.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Cajado rústico e cristal violeta.\n\nGolpe de cajado · 1,2 · COR 0 · Mesma zona · 0 Mana · 2 PV. Físico. Golpe curto, sem efeito adicional.\nPulso arcano · 3,4,5,6 · ESP +2 · Até 2 zonas · 2 Mana · 3 PV. Arcano. Rajada de essência violeta sem efeito adicional.",
+      "attacks": [
+        {
+          "name": "Golpe de cajado",
+          "roll": [
+            1,
+            2
+          ],
+          "attribute": "COR 0",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Golpe curto, sem efeito adicional.",
+          "page": 7
+        },
+        {
+          "name": "Pulso arcano",
+          "roll": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "attribute": "ESP +2",
+          "range": "Até 2 zonas",
+          "mana": 2,
+          "type": "Arcano",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Rajada de essência violeta sem efeito adicional.",
+          "page": 7
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-goblin-arqueiro",
+    "name": "Goblin Arqueiro",
+    "level": 1,
+    "category": "Comum",
+    "hp": 9,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADQBgCdASooACwAP12kx10yq6eko4z6UCuJZwAIFmYnMpsl4jUw+Tx7o4OVd4LMjFDruErwJP+Upt0t87otEQAA/ucAyhkEl60G8lFKUkzEeVZ5LZZSj+J9yfSbhzv+jxG4JiCu95ebFiBlArjUXcwInbwWpzatHNhHlmIx36GgyDI9TWbvgBZ8OCgMF6exjOUKXSrNHio2THuXvZ9Gk/QmoDA0bofX2XO/rAtyAOzY9LXxWN3/6tmAAAA=",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 0,
+      "agi": 2,
+      "ins": 2,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Humanoide goblinoide / atirador emboscador. Prefere posições protegidas por aliados ou obstáculos; sem bônus adicionais. Prioriza alvos expostos e tenta se afastar se o alvo está na mesma zona.",
+      "inventory": "Arco rústico e aljava de flechas",
+      "attackText": "Flecha perfurante · 1,2,3,4 · AGI +2 · Até 2 zonas · 0 Mana · 3 PV. Físico. Disparo concentrado, sem efeito adicional.\nTiro de contenção · 5,6 · AGI +2 · Até 2 zonas · 0 Mana · 2 PV. Físico. Se as duas casas causarem dano, impede o movimento até o fim do próximo turno do alvo.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 8\nHumanoide goblinoide / atirador emboscador. Prefere posições protegidas por aliados ou obstáculos; sem bônus adicionais. Prioriza alvos expostos e tenta se afastar se o alvo está na mesma zona.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 2. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Arco rústico e aljava de flechas.\n\nFlecha perfurante · 1,2,3,4 · AGI +2 · Até 2 zonas · 0 Mana · 3 PV. Físico. Disparo concentrado, sem efeito adicional.\nTiro de contenção · 5,6 · AGI +2 · Até 2 zonas · 0 Mana · 2 PV. Físico. Se as duas casas causarem dano, impede o movimento até o fim do próximo turno do alvo.",
+      "attacks": [
+        {
+          "name": "Flecha perfurante",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "AGI +2",
+          "range": "Até 2 zonas",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Disparo concentrado, sem efeito adicional.",
+          "page": 8
+        },
+        {
+          "name": "Tiro de contenção",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "AGI +2",
+          "range": "Até 2 zonas",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Se as duas casas causarem dano, impede o movimento até o fim do próximo turno do alvo.",
+          "page": 8
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-goblin-guerreiro",
+    "name": "Goblin Guerreiro",
+    "level": 1,
+    "category": "Comum",
+    "hp": 10,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBQCdASooACwAP12mx1yyrCeko4z6UCuJZwAAklWNxHodAz8+7x5qSU+0zK5VTmiNaxL7/pLTgAD+5wXVf2rKw4nSxw90vmq187U0+DzdOnJs3/BaixQv2MmAJSh7M7m9gLrdqR2xVUGmTi+kU3YcPnYOtjh2ok/Vcnq7RTpnZANxr4Z3dVDY/ucbB5Uz563q4Ov5WCt58b/HxFI5KS/INmrP5F4UZQAAAA==",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 1,
+      "agi": 1,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Humanoide goblinoide / combatente. Patrulha em grupos de 2 a 4; bônus de Golpe oportunista não acumula. Aproxima-se do alvo mais próximo e luta ao lado de aliados.",
+      "inventory": "Lâmina lascada e couro rústico",
+      "attackText": "Corte serrilhado · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 3 PV. Físico. Corte amplo, sem efeito adicional.\nGolpe oportunista · 5,6 · AGI +1 · Mesma zona · 0 Mana · 2 PV. Físico. +1 no teste de acerto quando outro goblinoide aliado estiver na mesma zona do alvo.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 9\nHumanoide goblinoide / combatente. Patrulha em grupos de 2 a 4; bônus de Golpe oportunista não acumula. Aproxima-se do alvo mais próximo e luta ao lado de aliados.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 1. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Lâmina lascada e couro rústico.\n\nCorte serrilhado · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 3 PV. Físico. Corte amplo, sem efeito adicional.\nGolpe oportunista · 5,6 · AGI +1 · Mesma zona · 0 Mana · 2 PV. Físico. +1 no teste de acerto quando outro goblinoide aliado estiver na mesma zona do alvo.",
+      "attacks": [
+        {
+          "name": "Corte serrilhado",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Corte amplo, sem efeito adicional.",
+          "page": 9
+        },
+        {
+          "name": "Golpe oportunista",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "AGI +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "+1 no teste de acerto quando outro goblinoide aliado estiver na mesma zona do alvo.",
+          "page": 9
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-goblin-escudeiro",
+    "name": "Goblin Escudeiro",
+    "level": 1,
+    "category": "Comum",
+    "hp": 12,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAQBgCdASooACwAP12uzmEyrSklo4gCUCuJZQDLpGmyREZbIYzkVwz9luHUcQBJvTzAkCQyTS6DZkAA/u7zuaarhUGEX60ZYHKUpdTq3K8MqLplMGE+GePkML0NL1tyq/c/ISnijtmBP9JZ2ErsjZGL20ZaOhqWSer6CX0hHY2wXyxrD5CornIOYtedBoHrLXA9r5hgSKQPEQOl5JIwdmgy+y50YrgVLgAUW8qDqmQRBuvKiKkjsC5/3poUWpOyZdGFtJIyV7IIAAAA",
+    "facts": {
+      "guard": 9,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 2,
+      "agi": 0,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Humanoide goblinoide / defensor. Guarda 9 já representa escudo reforçado, sem proteção adicional. Permanece à frente dos aliados mais frágeis.",
+      "inventory": "Escudo reforçado e espada curta",
+      "attackText": "Corte de guarda · 1,2,3,4 · COR +2 · Mesma zona · 0 Mana · 3 PV. Físico. Golpe concentrado, mantendo o escudo erguido.\nImpacto de escudo · 5,6 · COR +2 · Mesma zona · 0 Mana · 2 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 10\nHumanoide goblinoide / defensor. Guarda 9 já representa escudo reforçado, sem proteção adicional. Permanece à frente dos aliados mais frágeis.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Escudo reforçado e espada curta.\n\nCorte de guarda · 1,2,3,4 · COR +2 · Mesma zona · 0 Mana · 3 PV. Físico. Golpe concentrado, mantendo o escudo erguido.\nImpacto de escudo · 5,6 · COR +2 · Mesma zona · 0 Mana · 2 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "attacks": [
+        {
+          "name": "Corte de guarda",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +2",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Golpe concentrado, mantendo o escudo erguido.",
+          "page": 10
+        },
+        {
+          "name": "Impacto de escudo",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "COR +2",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+          "page": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-esqueleto-arqueiro",
+    "name": "Esqueleto Arqueiro",
+    "level": 1,
+    "category": "Comum",
+    "hp": 8,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAADQBgCdASooACwAP12cx1uyqigkJzgMklAriWcAAKhYdpWH0CZlayVu3zRFzePeIBMYuqe8TD4F86FDOnRFOsAA/ucC+0Hi/eFAYRSoUu3jZXS3qmKziQXcKOsemw5YAvAfKN4tM0RwoFgQZCRK6gMDHqIfZlI3A32y37yFwjIRlT0L20snRhac413xv+F56eQ1upjzohScup0wuJOpG8tPERGe9AWViMHwGQKYCN9+cEfwMpz99FLGylqd/xVU2AAAAA==",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 0,
+      "agi": 2,
+      "ins": 1,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Morto-vivo / atirador sentinela. Imune a veneno. Ataques de perfuração reduzem o dano total em 1 PV (mínimo 1 se causarem dano). Mantém distância.",
+      "inventory": "Ossos antigos, arco gasto e flechas",
+      "attackText": "Flecha de vigília · 1,2,3,4 · AGI +2 · Até 2 zonas · 0 Mana · 3 PV. Físico. Disparo concentrado, sem efeito adicional.\nTiro nas pernas · 5,6 · AGI +2 · Até 2 zonas · 0 Mana · 2 PV. Físico. Se ambas as casas causarem dano, impede movimento até o fim do próximo turno do alvo. Não acumula.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 11\nMorto-vivo / atirador sentinela. Imune a veneno. Ataques de perfuração reduzem o dano total em 1 PV (mínimo 1 se causarem dano). Mantém distância.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 2. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Ossos antigos, arco gasto e flechas.\n\nFlecha de vigília · 1,2,3,4 · AGI +2 · Até 2 zonas · 0 Mana · 3 PV. Físico. Disparo concentrado, sem efeito adicional.\nTiro nas pernas · 5,6 · AGI +2 · Até 2 zonas · 0 Mana · 2 PV. Físico. Se ambas as casas causarem dano, impede movimento até o fim do próximo turno do alvo. Não acumula.",
+      "attacks": [
+        {
+          "name": "Flecha de vigília",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "AGI +2",
+          "range": "Até 2 zonas",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Disparo concentrado, sem efeito adicional.",
+          "page": 11
+        },
+        {
+          "name": "Tiro nas pernas",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "AGI +2",
+          "range": "Até 2 zonas",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Se ambas as casas causarem dano, impede movimento até o fim do próximo turno do alvo. Não acumula.",
+          "page": 11
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-esqueleto-guerreiro",
+    "name": "Esqueleto Guerreiro",
+    "level": 1,
+    "category": "Comum",
+    "hp": 9,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAABQBwCdASooACwAP12ixluyq6ekJzgMklAriWcA0YMuqxms7VXZn6MGesh3Hf0jPdAV1cKUHiX9p/CTl9DZ3lhnn0wcAP7nAk7HQVISOo/eidn9F7WMk71JwASjAEjXuWG+otiZy0KlJ10UcqmnhpR53+PxvzpWylh7rqXokuLaMGsspf2OEacua8TR6OvjrP47t7N+1O66Tvki57k6SuEJoAztDwfoeoYkJ8o7g/xbNmNXcZH0EtXSiMCFQze/5IrOJf1MMaSgAA==",
+    "facts": {
+      "guard": 8,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 1,
+      "agi": 0,
+      "ins": 0,
+      "esp": 0,
+      "dice": 0,
+      "maxDice": 3,
+      "essence": 4,
+      "xp": 20,
+      "notes": "Morto-vivo / guerreiro sentinela. Imune a veneno. Ataques de perfuração reduzem o dano total em 1 PV (mínimo 1 se causarem dano). Avança contra o alvo mais próximo.",
+      "inventory": "Ossos antigos e espada enferrujada",
+      "attackText": "Corte enferrujado · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 3 PV. Físico. Golpe de espada sem efeito adicional.\nBatida de escudo · 5,6 · COR +1 · Mesma zona · 0 Mana · 2 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 12\nMorto-vivo / guerreiro sentinela. Imune a veneno. Ataques de perfuração reduzem o dano total em 1 PV (mínimo 1 se causarem dano). Avança contra o alvo mais próximo.\nReserva: 0 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 4 Essências para o grupo; 20 XP por jogador (regra de progressão proposta: nível × categoria). Ossos antigos e espada enferrujada.\n\nCorte enferrujado · 1,2,3,4 · COR +1 · Mesma zona · 0 Mana · 3 PV. Físico. Golpe de espada sem efeito adicional.\nBatida de escudo · 5,6 · COR +1 · Mesma zona · 0 Mana · 2 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "attacks": [
+        {
+          "name": "Corte enferrujado",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Golpe de espada sem efeito adicional.",
+          "page": 12
+        },
+        {
+          "name": "Batida de escudo",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "COR +1",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+          "page": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-hobgoblin",
+    "name": "Hobgoblin",
+    "level": 1,
+    "category": "Forte",
+    "hp": 16,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACQBwCdASooACwAP12cxF0yqiakqrVaqlAriWMAzu5sAipFADvETzYgCUhgFLKfJG7l2p/Chz/ut2vL68EokC2mK0GjZQAA/u+xs91Y0OTnD2z3X0CMXPz17TCIZyHmh22TiTDT6y1eIAGxzZZ2uQrnpoW0/U8GaVwi/g0En13HOvLM9rcIHfzlLh4jKfzYxCRzCggTjN4VW1cBXruFhOauDn52HWRsA0ARORmVcDAois2rX0LYsa0vsilEo2xB3lff/cPrKyWcNiEqFMdCRz4T/BbZ/P9Q3DHkhN7UJV05OoC7Ip7A+R4/aQAAAA==",
+    "facts": {
+      "guard": 10,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 2,
+      "agi": 1,
+      "ins": 2,
+      "esp": 0,
+      "dice": 1,
+      "maxDice": 3,
+      "essence": 6,
+      "xp": 40,
+      "notes": "Humanoide goblinoide / guerreiro tático. Disciplina marcial: +1 no teste de acerto quando outro goblinoide aliado está na mesma zona do alvo; não acumula. Mantém formação e prioriza o alvo mais próximo.",
+      "inventory": "Espada longa, escudo e fragmentos de armadura",
+      "attackText": "Corte marcial · 1,2,3,4 · COR +2 · Mesma zona · 0 Mana · 4 PV. Físico. Corte preciso, sem efeito adicional.\nQuebra de guarda · 5,6 · COR +2 · Mesma zona · 0 Mana · 3 PV. Físico. Se causar dano, reduz Guarda em 1 até o fim do próximo turno do alvo. Não acumula.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 13\nHumanoide goblinoide / guerreiro tático. Disciplina marcial: +1 no teste de acerto quando outro goblinoide aliado está na mesma zona do alvo; não acumula. Mantém formação e prioriza o alvo mais próximo.\nReserva: 1 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 1. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 6 Essências para o grupo; 40 XP por jogador (regra de progressão proposta: nível × categoria). Espada longa, escudo e fragmentos de armadura.\n\nCorte marcial · 1,2,3,4 · COR +2 · Mesma zona · 0 Mana · 4 PV. Físico. Corte preciso, sem efeito adicional.\nQuebra de guarda · 5,6 · COR +2 · Mesma zona · 0 Mana · 3 PV. Físico. Se causar dano, reduz Guarda em 1 até o fim do próximo turno do alvo. Não acumula.",
+      "attacks": [
+        {
+          "name": "Corte marcial",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +2",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 4,
+          "effect": "Corte preciso, sem efeito adicional.",
+          "page": 13
+        },
+        {
+          "name": "Quebra de guarda",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "COR +2",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 3,
+          "effect": "Se causar dano, reduz Guarda em 1 até o fim do próximo turno do alvo. Não acumula.",
+          "page": 13
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-mephit",
+    "name": "Mephit",
+    "level": 2,
+    "category": "Elite",
+    "hp": 20,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAACwBwCdASooACwAP12aw1eyqyejqrVeqlAriWYAwFvWTo/gx/ZCk2usvy+J7ut1yip+WTu4pqcWkTEISz6GOJSOsbwkd6gAAP7qZnTv15XNeQENMS5d1kqYJ4Vkp6PTSc0lEYFkIQg8eo4kuL4RohTP1E4xCS044ER401RxiqA1w7gQsF7wNWYp9uE5Kao4hwd2JbTEDMcvHJ17iac1liHQcZtSz1Q/uCKZr9Z/0cVI2mCbWu671bKjJFUspiDprCrO8hCHC7YHe2K2lRfkZtJCnC+ZavMCo/7Iits8AAA=",
+    "facts": {
+      "guard": 10,
+      "mana": 8,
+      "manaMax": 8,
+      "cor": 0,
+      "agi": 2,
+      "ins": 1,
+      "esp": 3,
+      "dice": 1,
+      "maxDice": 4,
+      "essence": 12,
+      "xp": 160,
+      "notes": "Elemental de água / conjurador controlador. Imune a veneno. Voo ignora terreno difícil, mas não atravessa obstáculos sólidos. Recomposição aquática: ao fim do turno em água abundante, recupera 2 PV em casas do grid original sem exceder valor inicial. Sem Mana usa Garras líquidas.",
+      "inventory": "Núcleo aquático e resíduo corrosivo",
+      "attackText": "Garras líquidas · 1,2 · AGI +2 · Mesma zona · 0 Mana · 4 PV. Físico. Golpe rápido com garras de água condensada.\nJato corrosivo · 3,4,5,6 · ESP +3 · Até 2 zonas · 2 Mana · 5 PV. Água. Se causar dano, reduz a Guarda do alvo em 1 até o fim do próximo turno. Não acumula.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 14\nElemental de água / conjurador controlador. Imune a veneno. Voo ignora terreno difícil, mas não atravessa obstáculos sólidos. Recomposição aquática: ao fim do turno em água abundante, recupera 2 PV em casas do grid original sem exceder valor inicial. Sem Mana usa Garras líquidas.\nReserva: 1 dados pretos iniciais (máx. 4); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 2. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 12 Essências para o grupo; 160 XP por jogador (regra de progressão proposta: nível × categoria). Núcleo aquático e resíduo corrosivo.\n\nGarras líquidas · 1,2 · AGI +2 · Mesma zona · 0 Mana · 4 PV. Físico. Golpe rápido com garras de água condensada.\nJato corrosivo · 3,4,5,6 · ESP +3 · Até 2 zonas · 2 Mana · 5 PV. Água. Se causar dano, reduz a Guarda do alvo em 1 até o fim do próximo turno. Não acumula.",
+      "attacks": [
+        {
+          "name": "Garras líquidas",
+          "roll": [
+            1,
+            2
+          ],
+          "attribute": "AGI +2",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 4,
+          "effect": "Golpe rápido com garras de água condensada.",
+          "page": 14
+        },
+        {
+          "name": "Jato corrosivo",
+          "roll": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "attribute": "ESP +3",
+          "range": "Até 2 zonas",
+          "mana": 2,
+          "type": "Água",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 5,
+          "effect": "Se causar dano, reduz a Guarda do alvo em 1 até o fim do próximo turno. Não acumula.",
+          "page": 14
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-guthash",
+    "name": "Guthash",
+    "level": 2,
+    "category": "Elite",
+    "hp": 22,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBgCdASooACwAP12uy18yrqilJzgIAlAriWUAzuxU6sSvK9RoJIMnkgUdfviwEUlnCDUiEOHf6U8UbeAAAP7tMNJzTgHLktTvblA+8LhJsoVF++CFzXchUT+d2lcI43Dj1IE2PtcwSenTepEHroAZFWfYB/tL+2OlA82e8aq5qHvHHURjtE+cU60jRO9PJ6PcHwm1ROCLg67kiNsKVEhbd8JxdpqtA/xOGvauOfbcEdjfbMlq1eSM3FVCN+qwHIGC7BvNMR8eZZZ1AAAAAA==",
+    "facts": {
+      "guard": 9,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 3,
+      "agi": 0,
+      "ins": 1,
+      "esp": 0,
+      "dice": 4,
+      "maxDice": 4,
+      "essence": 6,
+      "xp": 160,
+      "notes": "Besta corrompida / brutamonte propagadora. Imune a veneno. Terreno imundo e carniça não desaceleram. Fome insaciável: ao atingir alvo já ferido, ganha 1 dado preto (máx. 1 por turno). Prioriza presas feridas. Molde de vida ajustado para 18 casas/22 PV, pois o desenho da página 15 excede o total impresso e possui 11 colunas.",
+      "inventory": "Glândulas pútridas e presas de rato atroz",
+      "attackText": "Mordida pestilenta · 1,2,3 · COR +3 · Mesma zona · 0 Mana · 6 PV. Físico. Se causar dano, o alvo sofre 1 dano adicional no início do próximo turno.\nInvestida imunda · 4,5,6 · COR +2 · Até 1 zona · 0 Mana · 5 PV. Físico. Se causar dano, empurra 1 zona, se houver passagem. O modificador COR +2 é o impresso nessa técnica.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 15\nBesta corrompida / brutamonte propagadora. Imune a veneno. Terreno imundo e carniça não desaceleram. Fome insaciável: ao atingir alvo já ferido, ganha 1 dado preto (máx. 1 por turno). Prioriza presas feridas. Molde de vida ajustado para 18 casas/22 PV, pois o desenho da página 15 excede o total impresso e possui 11 colunas.\nReserva: 4 dados pretos iniciais (máx. 4); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 6 Essências para o grupo; 160 XP por jogador (regra de progressão proposta: nível × categoria). Glândulas pútridas e presas de rato atroz.\n\nMordida pestilenta · 1,2,3 · COR +3 · Mesma zona · 0 Mana · 6 PV. Físico. Se causar dano, o alvo sofre 1 dano adicional no início do próximo turno.\nInvestida imunda · 4,5,6 · COR +2 · Até 1 zona · 0 Mana · 5 PV. Físico. Se causar dano, empurra 1 zona, se houver passagem. O modificador COR +2 é o impresso nessa técnica.",
+      "attacks": [
+        {
+          "name": "Mordida pestilenta",
+          "roll": [
+            1,
+            2,
+            3
+          ],
+          "attribute": "COR +3",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 6,
+          "effect": "Se causar dano, o alvo sofre 1 dano adicional no início do próximo turno.",
+          "page": 15
+        },
+        {
+          "name": "Investida imunda",
+          "roll": [
+            4,
+            5,
+            6
+          ],
+          "attribute": "COR +2",
+          "range": "Até 1 zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 5,
+          "effect": "Se causar dano, empurra 1 zona, se houver passagem. O modificador COR +2 é o impresso nessa técnica.",
+          "page": 15
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-bugbear",
+    "name": "Bugbear",
+    "level": 2,
+    "category": "Forte",
+    "hp": 22,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRgABAABXRUJQVlA4IPQAAABQBwCdASooACwAP12myV2yrCgkpykiUCuJYwDSNFza9kKhhGK2y0TN/yj+2KboL8dAfw0+BuMiI62QZIUubZdzEKIAAP7tNAReubD6za7CMjAsj7T7Sxrb6qQUdYnOdbEcm0tng5Mvdmm8o7Zrlob1612lfS/jjTiEYPFzl2d58eVzfHsbY2Mi2hqM1k7vLCTzdKbEsYfNNU0Qr8/hm3L2+yruSy1AIcAx94HKJyhwqbimuQE2lBGQptkVrFoVwVeTW8m13A2Zo5CJ5jG0fkJyba7OXpAJexHwTLSL1H5BcPFYPPludiRSExPqh9lTUVVVYAAA",
+    "facts": {
+      "guard": 9,
+      "mana": 0,
+      "manaMax": 0,
+      "cor": 3,
+      "agi": 1,
+      "ins": 1,
+      "esp": 0,
+      "dice": 1,
+      "maxDice": 3,
+      "essence": 8,
+      "xp": 80,
+      "notes": "Humanoide goblinoide / brutamonte emboscador. Emboscada: +1 no acerto do primeiro ataque do combate se o alvo ainda não tiver agido. Procura iniciar o combate de surpresa, prioriza alvos isolados.",
+      "inventory": "Clava espinhosa e couro grosso",
+      "attackText": "Clavada brutal · 1,2,3,4 · COR +3 · Mesma zona · 0 Mana · 5 PV. Físico. Golpe pesado com clava espinhosa, sem efeito adicional.\nVarredura de clava · 5,6 · COR +3 · Mesma zona · 0 Mana · 4 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 16\nHumanoide goblinoide / brutamonte emboscador. Emboscada: +1 no acerto do primeiro ataque do combate se o alvo ainda não tiver agido. Procura iniciar o combate de surpresa, prioriza alvos isolados.\nReserva: 1 dados pretos iniciais (máx. 3); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 1. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 8 Essências para o grupo; 80 XP por jogador (regra de progressão proposta: nível × categoria). Clava espinhosa e couro grosso.\n\nClavada brutal · 1,2,3,4 · COR +3 · Mesma zona · 0 Mana · 5 PV. Físico. Golpe pesado com clava espinhosa, sem efeito adicional.\nVarredura de clava · 5,6 · COR +3 · Mesma zona · 0 Mana · 4 PV. Físico. Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+      "attacks": [
+        {
+          "name": "Clavada brutal",
+          "roll": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "attribute": "COR +3",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 5,
+          "effect": "Golpe pesado com clava espinhosa, sem efeito adicional.",
+          "page": 16
+        },
+        {
+          "name": "Varredura de clava",
+          "roll": [
+            5,
+            6
+          ],
+          "attribute": "COR +3",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 4,
+          "effect": "Se causar dano, empurra o alvo 1 zona, se houver passagem.",
+          "page": 16
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-thoqqua",
+    "name": "Thoqqua",
+    "level": 2,
+    "category": "Elite",
+    "hp": 28,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAAAQCACdASooACwAP12ixVwyq6ekKrqpWlAriWwAuwBkkVDguwI3NeSPpzYLglgTxUPyFgvDnyCWAOgwJL0QuIx3+be8V6Jp/dmoAP7vtIQ5WyPDyKGwIraYj+Wb8h9+2iA+5cPN8ljuSZvSbrv2T1964XMIOCTPOUucT7lKQifdJicbyvTgj6bxOuUJfmHwMkbpjmKQNCgMD9DBoaL5xOX+i+tMFWPvS1vVup4IWvWHQ314gG3Nw14s0MiQLkPp3Hi/U1DTf/Zq94sxg7kwKfQEIrgNV9AshX4ox7dJLZxfZvr5eah+NzEgRfSzzpnT4U2DQUFJZIugEUn9QKQAAA==",
+    "facts": {
+      "guard": 10,
+      "mana": 6,
+      "manaMax": 6,
+      "cor": 3,
+      "agi": 0,
+      "ins": 1,
+      "esp": 2,
+      "dice": 1,
+      "maxDice": 4,
+      "essence": 12,
+      "xp": 160,
+      "notes": "Elemental / escavador destruidor. Imune a Fogo. Escavação: move-se por terra/rocha até 1 zona por turno; emerge antes de atacar; não termina o turno enterrado. Vulnerável a Água: +1 dano em uma casa atingida, limitado aos PV restantes. Prioriza alvos isolados; sem Mana usa Investida ígnea.",
+      "inventory": "Núcleo incandescente e placas de rocha vulcânica",
+      "attackText": "Investida ígnea · 1,2,3 · COR +3 · Mesma zona · 0 Mana · 5 PV. Fogo. Se causar dano, aplica Queimadura: perde 1 PV ao fim do próximo turno; não acumula.\nErupção subterrânea · 4,5,6 · ESP +2 · Até 1 zona · 3 Mana · 6 PV. Fogo. Se causar dano, impede movimento até o fim do próximo turno do alvo.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 17\nElemental / escavador destruidor. Imune a Fogo. Escavação: move-se por terra/rocha até 1 zona por turno; emerge antes de atacar; não termina o turno enterrado. Vulnerável a Água: +1 dano em uma casa atingida, limitado aos PV restantes. Prioriza alvos isolados; sem Mana usa Investida ígnea.\nReserva: 1 dados pretos iniciais (máx. 4); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 12 Essências para o grupo; 160 XP por jogador (regra de progressão proposta: nível × categoria). Núcleo incandescente e placas de rocha vulcânica.\n\nInvestida ígnea · 1,2,3 · COR +3 · Mesma zona · 0 Mana · 5 PV. Fogo. Se causar dano, aplica Queimadura: perde 1 PV ao fim do próximo turno; não acumula.\nErupção subterrânea · 4,5,6 · ESP +2 · Até 1 zona · 3 Mana · 6 PV. Fogo. Se causar dano, impede movimento até o fim do próximo turno do alvo.",
+      "attacks": [
+        {
+          "name": "Investida ígnea",
+          "roll": [
+            1,
+            2,
+            3
+          ],
+          "attribute": "COR +3",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Fogo",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 5,
+          "effect": "Se causar dano, aplica Queimadura: perde 1 PV ao fim do próximo turno; não acumula.",
+          "page": 17
+        },
+        {
+          "name": "Erupção subterrânea",
+          "roll": [
+            4,
+            5,
+            6
+          ],
+          "attribute": "ESP +2",
+          "range": "Até 1 zona",
+          "mana": 3,
+          "type": "Fogo",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 6,
+          "effect": "Se causar dano, impede movimento até o fim do próximo turno do alvo.",
+          "page": 17
+        }
+      ]
+    }
+  },
+  {
+    "id": "css-belak-o-exilado",
+    "name": "Belak, o Exilado",
+    "level": 3,
+    "category": "Chefe",
+    "hp": 45,
+    "cells": [
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 2,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 1,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      },
+      {
+        "pv": 0,
+        "special": false
+      }
+    ],
+    "legend": "Sem número = 1 PV • Risque ao zerar.",
+    "portrait": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAACQBwCdASooACwAP12UwFgyqaajqrquqlAriWUA0JMwtESAb+bog3Ev2Fw30QP0XuBW1FqNVDa629TvwB6NWtuftnMtVYAA/up0qky3ei1VIeC8lprk/YsOfvFpEu/lDC/a109LdE1llAMgOMgZluTNrP82OUBpazxLWOh9ERboSrVL2DJcoI0Ckp0IzkN0IDNBBRMUKi3NN9j0b0V6PA6zs1KGVkKzSzF/rxikL0Uv0NOA4nzsIcpLPKkP2zlFJ9nYvWS565uHCY8xawrUwn0vxrXCwkn1/Wzpkvw7pisuorj+g0ZXQhbRGBsGmQlfHSzAAA==",
+    "facts": {
+      "guard": 11,
+      "mana": 20,
+      "manaMax": 20,
+      "cor": 0,
+      "agi": 0,
+      "ins": 2,
+      "esp": 4,
+      "dice": 2,
+      "maxDice": 4,
+      "essence": 24,
+      "xp": 450,
+      "notes": "Humanoide / druida corruptor. Vínculo com Gulthias: no início do turno cura até 2 PV em casas não destruídas enquanto a árvore estiver intacta. Invocação corrompida: uma vez por combate, gasta 4 Mana e uma ação para invocar até 2 Ramos Secos em zonas livres próximas. F2 ao chegar a 20 PV ou menos: recupera até 4 Mana uma vez, não regride. Sem Mana, cajado. Fases, invocação, Mana e regeneração são conduzidas pelo mestre.",
+      "inventory": "450 XP por jogador participante (impresso na ficha)",
+      "attackText": "Raiz estranguladora · F1 1,2,3 / F2 1,2 · ESP +4 · 2 zonas · 3 Mana · 6 PV. Mágico. Se causar dano, perde 1 ponto de deslocamento até o fim do próximo turno.\nEstilhaço rubro · F1 4,5,6 / F2 3,4 · ESP +4 · 3 zonas · 4 Mana · 7 PV. Mágico. Espinhos e fragmentos rubros explodem no alvo, sem efeito adicional.\nIra de Gulthias · F1 — / F2 5,6 · ESP +4 · 2 zonas · 5 Mana · 8 PV. Mágico. Se causar dano, alvo recebe −1 no próximo teste de ataque até o fim do próximo turno.\nCajado · Reserva · COR +0 · Mesma zona · 0 Mana · 2 PV. Físico. Ataque básico se a magia sorteada for inviável ou faltar Mana.",
+      "text": "PDF Bestiário Cidadela sem Sol · pág. 18\nHumanoide / druida corruptor. Vínculo com Gulthias: no início do turno cura até 2 PV em casas não destruídas enquanto a árvore estiver intacta. Invocação corrompida: uma vez por combate, gasta 4 Mana e uma ação para invocar até 2 Ramos Secos em zonas livres próximas. F2 ao chegar a 20 PV ou menos: recupera até 4 Mana uma vez, não regride. Sem Mana, cajado. Fases, invocação, Mana e regeneração são conduzidas pelo mestre.\nReserva: 2 dados pretos iniciais (máx. 4); duplos nos 2d6 comuns geram 1 para uso futuro.\nIniciativa: 2d6 + 0. Move até 1 zona e executa 1 ação/ataque por turno. Se ataque sorteado inviável, use outro viável; sem alvo, mova-se.\nRecompensa: 24 Essências para o grupo; 450 XP por jogador (impresso na ficha). 450 XP por jogador participante (impresso na ficha).\n\nRaiz estranguladora · F1 1,2,3 / F2 1,2 · ESP +4 · 2 zonas · 3 Mana · 6 PV. Mágico. Se causar dano, perde 1 ponto de deslocamento até o fim do próximo turno.\nEstilhaço rubro · F1 4,5,6 / F2 3,4 · ESP +4 · 3 zonas · 4 Mana · 7 PV. Mágico. Espinhos e fragmentos rubros explodem no alvo, sem efeito adicional.\nIra de Gulthias · F1 — / F2 5,6 · ESP +4 · 2 zonas · 5 Mana · 8 PV. Mágico. Se causar dano, alvo recebe −1 no próximo teste de ataque até o fim do próximo turno.\nCajado · Reserva · COR +0 · Mesma zona · 0 Mana · 2 PV. Físico. Ataque básico se a magia sorteada for inviável ou faltar Mana.",
+      "attacks": [
+        {
+          "name": "Raiz estranguladora",
+          "roll": [
+            1,
+            2,
+            3
+          ],
+          "phase2": [
+            1,
+            2
+          ],
+          "attribute": "ESP +4",
+          "range": "2 zonas",
+          "mana": 3,
+          "type": "Mágico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 6,
+          "effect": "Se causar dano, perde 1 ponto de deslocamento até o fim do próximo turno.",
+          "page": 18
+        },
+        {
+          "name": "Estilhaço rubro",
+          "roll": [
+            4,
+            5,
+            6
+          ],
+          "phase2": [
+            3,
+            4
+          ],
+          "attribute": "ESP +4",
+          "range": "3 zonas",
+          "mana": 4,
+          "type": "Mágico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 7,
+          "effect": "Espinhos e fragmentos rubros explodem no alvo, sem efeito adicional.",
+          "page": 18
+        },
+        {
+          "name": "Ira de Gulthias",
+          "roll": [],
+          "phase2": [
+            5,
+            6
+          ],
+          "attribute": "ESP +4",
+          "range": "2 zonas",
+          "mana": 5,
+          "type": "Mágico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 8,
+          "effect": "Se causar dano, alvo recebe −1 no próximo teste de ataque até o fim do próximo turno.",
+          "page": 18
+        },
+        {
+          "name": "Cajado",
+          "roll": [],
+          "attribute": "COR +0",
+          "range": "Mesma zona",
+          "mana": 0,
+          "type": "Físico",
+          "grid": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "printedDamage": 2,
+          "effect": "Ataque básico se a magia sorteada for inviável ou faltar Mana.",
+          "page": 18
+        }
+      ]
+    }
+  }
+]
