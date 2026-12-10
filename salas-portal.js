@@ -4,7 +4,7 @@ window.EdenRooms=(()=>{
  const defaultWorld='jardim-do-eden';
  function worldId(v){return Object.hasOwn(worlds,v)?v:defaultWorld}
  function scope(v){return worldId(v)===defaultWorld?'':':'+worldId(v)}
- function catalogUrl(path,world,params={}){const q=new URLSearchParams({...params,sistema:worldId(world),...(path==='arvore.html'?{v:'2'}:{})});return './'+path+'?'+q.toString()}
+ function catalogUrl(path,world,params={}){const q=new URLSearchParams({...params,sistema:worldId(world),...(['arvore.html','arsenal.html'].includes(path)?{v:'2'}:{})});return './'+path+'?'+q.toString()}
  function setCatalogFrames(world){for(const frame of document.querySelectorAll('iframe[data-catalog-src]')){const src=frame.dataset.catalogSrc,path=src.split('?')[0].replace(/^\.\//,'');const url=catalogUrl(path,world,{integrado:'1'});if(src!==url){frame.removeAttribute('src');frame.dataset.catalogSrc=url}frame.title=(path==='arvore.html'?'Árvore Elemental':'Arsenal')+' · '+worlds[worldId(world)].name}}
  function arsenal(world){const rows=worldId(world)==='cidadela-sem-sol'?window.CIDADELA_ARSENAL:window.EDEN_ARSENAL;return Array.isArray(rows)?rows:[]}
  const key=(u,p,role)=>'eden-room-selection-v1:'+p.url+':'+u.id+':'+role;
