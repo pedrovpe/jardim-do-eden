@@ -121,7 +121,7 @@ begin
 end;
 $progress$;
 create or replace function public.eden_character_create(p_room uuid,p_name text)
-returns jsonb language plpgsql security definer set search_path='' as $
+returns jsonb language plpgsql security definer set search_path='' as $create_character$
 declare u uuid:=auth.uid(); w text; c public.eden_characters;
 begin
  select r.world_id into w from eden_private.rooms r join public.eden_health_presence p on p.room_id=r.id where p.owner_id=u and r.id=p_room and r.expires_at>now() for update of p;
@@ -129,7 +129,7 @@ begin
  if p_name is null or char_length(btrim(p_name)) not between 1 and 60 then raise exception 'Informe um nome de até 60 caracteres'; end if;
  insert into public.eden_characters(owner_id,world_id,name,level,essence) values(u,w,btrim(p_name),case when w='cidadela-sem-sol' then 2 else 1 end,case when w='cidadela-sem-sol' then 20 else 10 end) returning * into c;
  return jsonb_build_object('id',c.id,'name',c.name,'level',c.level,'current',0,'max',0);
-end $;
+end $create_character$;
 revoke all on function public.eden_character_xp_add(uuid,uuid,bigint,integer),public.eden_character_level_up(uuid,uuid,bigint),public.eden_character_essence_change(uuid,uuid,bigint,integer),public.eden_character_create(uuid,text) from public,anon,authenticated;
 grant execute on function public.eden_character_xp_add(uuid,uuid,bigint,integer),public.eden_character_level_up(uuid,uuid,bigint),public.eden_character_essence_change(uuid,uuid,bigint,integer),public.eden_character_create(uuid,text) to authenticated;
 
