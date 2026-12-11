@@ -312,3 +312,6 @@ body.eden-refined.paragon-embedded main{padding:12px;max-width:none}
 .profile-class-bonus{font-size:13px;color:#e6bf70}
 .profile-class-description{padding:9px;border-radius:6px;background:#0b192e;font-size:12px;line-height:1.45;color:#dbe5f1}
 .profile-class-description p{margin:5px 0}.profile-class-reserve strong{font-size:13px;color:#f7faff}.profile-class-rest{font-size:12px!important;padding:5px 8px!important}
+
+/* Habilidades pessoais e seleção de cura/defesa. */
+.eden-player #spellControls{display:flex;flex-wrap:wrap;gap:6px}.eden-player #spellControls select{min-width:0;max-width:100%}.eden-player #spellControls [hidden]{display:none!important}.ability-dialog .pf-grid{width:min(100%,350px);margin:10px auto}.ability-dialog .pf-cell.ability-heal-cell{background:#316f62!important;color:#fff;border-color:#8ccdb4}.ability-dialog .pf-cell{font-size:11px;min-width:0;padding:0;aspect-ratio:1}.eden-player .pf-card>.pf-row{flex-wrap:wrap;margin-top:6px}#masterAbilityRequests{margin:12px 0}#masterAbilityRequests .eden-atk-pending{margin-top:8px}
