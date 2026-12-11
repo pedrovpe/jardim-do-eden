@@ -302,3 +302,13 @@ body.eden-refined.paragon-embedded main{padding:12px;max-width:none}
 .profile-white-count{min-width:14px;text-align:center;color:#fff;font:600 15px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .eden-player .profile-white-dice .profile-dice-button,.master-sheets .profile-white-dice .profile-dice-button{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;width:23px;height:25px;min-width:23px;min-height:0;padding:0;border:1px solid #496785;border-radius:5px;background:#132641;color:#fff;font:600 15px/1 system-ui,sans-serif}
 .profile-white-dice .profile-dice-button:disabled{opacity:.45}
+
+/* Seletor de classe e consulta compacta. */
+.profile-class-panel{display:grid;gap:7px;min-width:0;padding:10px;background:#132641;border:1px solid #496785;border-radius:8px}
+.profile-class-row,.profile-class-reserve{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.profile-class-label{display:flex;align-items:center;gap:8px;flex:1;min-width:0;font-size:13px;color:#e6bf70}
+.profile-class-select{flex:1;min-width:0;width:100%;background:#0b192e;color:#f7faff;border:1px solid #496785;border-radius:6px;padding:7px;font-size:13px}
+.eden-player .profile-class-panel .profile-class-help,.master-sheets .profile-class-panel .profile-class-help{justify-self:start;min-height:0;padding:4px 8px;font-size:12px;border:1px solid #496785;border-radius:6px;color:#bbcce2;background:#0b192e}
+.profile-class-bonus{font-size:13px;color:#e6bf70}
+.profile-class-description{padding:9px;border-radius:6px;background:#0b192e;font-size:12px;line-height:1.45;color:#dbe5f1}
+.profile-class-description p{margin:5px 0}.profile-class-reserve strong{font-size:13px;color:#f7faff}.profile-class-rest{font-size:12px!important;padding:5px 8px!important}
