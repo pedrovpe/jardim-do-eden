@@ -45,7 +45,7 @@ begin
 end;
 $state$;
 create or replace function public.eden_character_martial_attack(p_room uuid,p_character uuid,p_item text,p_weapon text,p_target text,p_anchor integer,p_bonus integer[]) returns uuid language plpgsql security definer set search_path='' as $attack$
-declare r eden_private.rooms; spec jsonb; d jsonb; target jsonb; g jsonb; placed jsonb; mode text; i integer; count_bonus integer; v integer; result uuid; n text;
+declare r eden_private.rooms; spec jsonb; d jsonb; target jsonb; g jsonb; placed jsonb; mode text; i integer; count_bonus integer; v integer; damage_bonus integer; result uuid; n text;
 begin
  perform eden_private.require_character(p_room,p_character);
  select * into r from eden_private.rooms where id=p_room and expires_at>now() for update;
@@ -59,8 +59,9 @@ begin
  if p_bonus is null or cardinality(p_bonus)<>count_bonus or exists(select 1 from unnest(p_bonus) x where x is null or x<0 or x>80) or (select count(distinct x) from unnest(p_bonus) x)<>count_bonus then raise exception 'Seleção de bônus inválida'; end if;
  foreach i in array p_bonus loop
   v:=(g->>i)::integer;
-  if v<1 or v+case when mode='add2' then 2 else 1 end>999 or (mode='numbered' and v<2) then raise exception 'Selecione uma casa atingida válida'; end if;
-  g:=jsonb_set(g,array[i::text],to_jsonb(v+case when mode='add2' then 2 else 1 end));
+  damage_bonus := case when mode='add2' then 2 else 1 end;
+  if v<1 or v+damage_bonus>999 or (mode='numbered' and v<2) then raise exception 'Selecione uma casa atingida válida'; end if;
+  g:=jsonb_set(g,array[i::text],to_jsonb(v+damage_bonus));
  end loop;
  select value into target from jsonb_array_elements(r.snapshot->'monsters') where value->>'instanceId'=p_target;
  if target is null then raise exception 'Monstro indisponível'; end if;
