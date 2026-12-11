@@ -92,5 +92,5 @@ renderTree();renderDetails();new ResizeObserver(resize).observe(svg);
 const tabs=document.getElementById('treeTypeTabs'),elemental=document.getElementById('elementalTreePanel'),martial=document.getElementById('martialTreePanel');
 function show(kind){const on=kind==='martial';elemental.hidden=on;martial.hidden=!on;document.getElementById('openCalc').hidden=on;for(const b of tabs.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.tree===kind));if(on)requestAnimationFrame(resize)}
 for(const b of tabs.querySelectorAll('button'))b.onclick=()=>show(b.dataset.tree);
-show(new URLSearchParams(location.search).get('arvore')==='marcial'?'marcial':'elemental');
+show(new URLSearchParams(location.search).get('arvore')==='marcial'?'martial':'elemental');
 })();
