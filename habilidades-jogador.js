@@ -8,5 +8,16 @@ const available=(s,state)=>s.uses===0?Infinity:Math.max(0,s.uses-(state?.used?.[
 function variants(s,raw){const a=window.EdenAttackUI.arr(raw),m=mode(s),eligible=a.map((v,i)=>v>0&&v+(m==='add2'?2:1)<=999&&(m!=='numbered'||v>=2)?i:-1).filter(i=>i>=0);if(!m||!a.some(Boolean))return null;if(m==='weapon')return {base:a,count:0,eligible:[]};const count=m==='two'?Math.min(2,eligible.length):1;if(!count||eligible.length<count)return null;return {base:a,count,eligible}}
 function modified(s,raw,cells){const config=variants(s,raw);if(!config||cells.length!==config.count||new Set(cells).size!==cells.length||cells.some(i=>!config.eligible.includes(i)))return null;const a=config.base.slice();for(const i of cells)a[i]+=mode(s)==='add2'?2:1;return a}
 const healRule=(world,id)=>heals[world+':'+id.slice(6)]||null;
-return {all,map,mode,available,variants,modified,healRule};
+// Prefer cells where reduction actually preserves health/protection, without inventing damage.
+const defenseCap=id=>id==='marcial:defesa:1'?1:id==='marcial:defesa:9'?2:id==='marcial:mobilidade:8'?-1:0;
+function defenseCells(raw,target,cap,preferred=null){
+ const hits=window.EdenAttackUI.arr(raw),out=Array(81).fill(0);
+ if(cap<0)return out;
+ const capacity=i=>Array.isArray(target?.current)&&target.current.length===81?Math.max(0,Number(target.current[i])||0)+Math.max(0,Number(target.protection?.[i])||0):hits[i];
+ const rank=i=>{const damage=hits[i]-out[i],hp=capacity(i);return [damage>0&&damage<=hp?1:0,hp>0?1:0,Math.min(damage,hp),damage,-i]};
+ const cmp=(a,b)=>{const x=rank(a),y=rank(b);for(let j=0;j<x.length;j++)if(x[j]!==y[j])return y[j]-x[j];return 0};
+ for(let k=0;k<cap;k++){const eligible=hits.map((v,i)=>v>out[i]?i:-1).filter(i=>i>=0);if(!eligible.length)break;const i=k===0&&eligible.includes(preferred)?preferred:eligible.sort(cmp)[0];out[i]++}
+ return out
+}
+return {all,map,mode,available,variants,modified,healRule,defenseCap,defenseCells};
 })();
