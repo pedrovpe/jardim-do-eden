@@ -91,7 +91,7 @@ function openEffect(r){if(!martialReady){alert('Aguarde a sincronização das ha
 
 // Contextual actions and persistent, synchronized effects. No arbitrary numerical buff input.
 function openStructuredEffect(s){
- const ctx=abilityContext(),rule=AB.effectRules[s.id],targets=rule.scope.startsWith('monster')?attackTargets().map(t=>({id:t.id,name:t.name,kind:'monster'})):healthRows.filter(t=>!rule.others||t.owner_id!==ctx.cid).map(t=>({id:t.owner_id,name:t.name,kind:'player'}));let selected=new Set(),zone,notes;
+ const ctx=abilityContext(),rule=AB.effectRules[s.id],targets=rule.scope.startsWith('monster')?attackTargets().map(t=>({id:t.id,name:t.name,kind:'monster'})):healthRows.filter(t=>!rule.others||t.owner_id!==ctx.cid).map(t=>({id:t.owner_id,name:t.name,kind:'player'}));let selected=new Set(),zone,notes,parent=null;const trigger=['marcial:ofensiva:1','marcial:ofensiva:3','marcial:mobilidade:1','marcial:tatica:5'].includes(s.id),history=(martialState.history||[]).filter(h=>h.direction==='player'&&(s.id==='marcial:ofensiva:3'?h.martial_info?.kill:s.id==='marcial:ofensiva:1'||s.id==='marcial:tatica:5'?h.martial_info?.damage>0:true));
  if(rule.scope==='self')selected.add(ctx.cid);
  abilityDialog(s.name,s.effect,host=>{
   host.append(node('p','pf-small','Duração: '+rule.duration+(rule.stat?' · '+rule.stat+': '+(rule.value>0?'+':'')+rule.value:'')));
@@ -99,23 +99,24 @@ function openStructuredEffect(s){
    if(!targets.length)host.append(node('p','pf-small','Nenhum alvo disponível.'));
    const list=node('div','martial-target-picker');for(const t of targets){const label=node('label',''),check=node('input');check.type='checkbox';check.onchange=()=>{if(check.checked){if(selected.size>=(rule.max||1)){if((rule.max||1)===1){selected.clear();for(const x of list.querySelectorAll('input'))x.checked=false;check.checked=true}else{check.checked=false;return}}selected.add(t.id)}else selected.delete(t.id)};label.append(check,node('span','',t.name));list.append(label)}host.append(list)
   }
+  if(trigger){const sel=select([['','Escolha o gatilho'],...history.map(h=>[h.id,h.target_name+' · '+(h.martial_info?.kill?'derrotado':'ataque confirmado')])],'');sel.onchange=()=>{parent=sel.value||null};host.append(field('Ataque que ativou a técnica',sel))}
   if(rule.zone||rule.move){zone=inp('');host.append(field(rule.zone?'Zona afetada':'Destino / zona de movimento',zone))}
   notes=area('',300);host.append(field('Condição ou momento da ativação',notes),node('p','pf-small','O mestre confirma condições, alcance e duração. O efeito ativo aparece na sala após a confirmação.'))
- },()=>{if(!selected.size)throw Error('Selecione pelo menos um alvo.');if(rule.zone&&!zone?.value.trim())throw Error('Informe a zona afetada.');return sendAbility(s.id,'effect',{targets:rule.scope==='self'?[{id:ctx.cid,kind:'player'}]:targets.filter(t=>selected.has(t.id)).map(t=>({id:t.id,kind:t.kind})),zone:zone?.value.trim()||'',notes:notes.value.trim()},ctx)})
+ },()=>{if(!selected.size)throw Error('Selecione pelo menos um alvo.');if(trigger&&!parent)throw Error('Selecione o ataque que ativou a técnica.');if(rule.zone&&!zone?.value.trim())throw Error('Informe a zona afetada.');return sendAbility(s.id,'effect',{targets:rule.scope==='self'?[{id:ctx.cid,kind:'player'}]:targets.filter(t=>selected.has(t.id)).map(t=>({id:t.id,kind:t.kind})),zone:zone?.value.trim()||'',notes:notes.value.trim(),parent},ctx)})
 }
 function renderMartialCombat(){
  const host=$('martialCombatActions');if(!host)return;
  host.hidden=!user||!character||!roomAccess||tab!=='combat';if(host.hidden)return;
  const acquired=AB.all.filter(s=>items.get(s.id)?.kind==='martial');
  const active=martialState.active||[];
- const signature=JSON.stringify([character.id,loaded,martialReady,acquired.map(s=>s.id),martialState.used,active,martialState.history]);
+ const ready=martialReady&&martialStateKey===roomAccess.room+'|'+character.id+'|'+user.id;const signature=JSON.stringify([character.id,loaded,ready,acquired.map(s=>s.id),martialState.used,active,martialState.history]);
  if(host._signature===signature)return;host._signature=signature;host.replaceChildren();
  if(!loaded||(!acquired.length&&!active.length)){host.hidden=true;return}
  const details=node('details','martial-combat-actions'),summary=node('summary','','Técnicas e efeitos de combate');details.open=true;details.append(summary);
- if(!martialReady){details.append(node('p','pf-small','Sincronizando habilidades…'));host.append(details);return}
+ if(!ready){details.append(node('p','pf-small','Sincronizando habilidades…'));host.append(details);return}
  for(const e of active){const r=e.rule||{},card=node('div','martial-active-effect');card.append(node('strong','',e.name+' · '+e.actor_name),node('p','pf-small',(e.targets||[]).map(t=>t.name).join(', ')+(e.zone?' · Zona '+e.zone:'')+' · '+r.duration),node('p','pf-small',e.effect));details.append(card)}
  const self=character.id,totals=['guard','attack','initiative','move'].map(stat=>[stat,AB.effectsFor(active,self,null,self,stat).value]).filter(([,v])=>v);
- if(totals.length)details.append(node('p','pf-stats',totals.map(([k,v])=>({guard:'Guarda',attack:'Acerto',initiative:'Iniciativa',move:'Deslocamento'})[k]+': '+(v>0?'+':'')+v).join(' · ')));
+ if(acquired.some(s=>s.id==='marcial:defesa:2'))details.append(node('p','pf-stats','Firmeza · +1 em testes de resistência a empurrões, quedas e deslocamentos.'));if(totals.length)details.append(node('p','pf-stats',totals.map(([k,v])=>({guard:'Guarda',attack:'Acerto',initiative:'Iniciativa',move:'Deslocamento'})[k]+': '+(v>0?'+':'')+v).join(' · ')));
  for(const group of [['Antes / durante o turno',s=>AB.effectRules[s.id]&&!AB.effectRules[s.id].passive&&!AB.effectRules[s.id].onHit],['Ataques e reações',s=>AB.mode(s)||['marcial:defesa:4','marcial:defesa:7','marcial:defesa:1','marcial:defesa:9','marcial:mobilidade:8'].includes(s.id)],['Passivas',s=>s.type==='Passiva']]){
   const list=acquired.filter(group[1]);if(!list.length)continue;const row=node('div','martial-combat-buttons');details.append(node('h3','',group[0]));
   for(const s of list){const n=AB.available(s,martialState),label=s.name+(s.uses?' · '+n+'/'+s.uses:' · ativa');let action=()=>openEffect(items.get(s.id));if(AB.mode(s))action=()=>openMartialAttack(s);else if(['marcial:defesa:4','marcial:defesa:7','marcial:defesa:1','marcial:defesa:9','marcial:mobilidade:8'].includes(s.id))action=()=>{const target=$('playerAttackQueue');target.scrollIntoView({block:'start',behavior:'smooth'});if(!attackRows.some(r=>r.direction==='monster'))alert('Nenhum ataque recebido pendente.')};const b=btn(label,action);b.disabled=n<=0||s.type==='Passiva'||(AB.extraAttack(s.id)&&!martialAttackChoices(s.id).length);b.title=s.effect;row.append(b)}details.append(row)
