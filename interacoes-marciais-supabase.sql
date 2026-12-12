@@ -5,6 +5,9 @@ alter table eden_private.attack_requests add column if not exists martial_info j
 alter table eden_private.ability_requests add column if not exists expired_at timestamptz;
 alter table eden_private.ability_requests enable row level security;
 alter table eden_private.martial_usage enable row level security;
+create table if not exists eden_private.martial_combat_clock(room_id uuid primary key references eden_private.rooms(id) on delete cascade,started_at timestamptz not null default now());
+alter table eden_private.martial_combat_clock enable row level security;
+revoke all on eden_private.martial_combat_clock from public,anon,authenticated;
 
 create or replace function eden_private.martial_rotate(g jsonb,r integer) returns jsonb
 language plpgsql immutable set search_path='' as $rot$
@@ -78,7 +81,7 @@ language sql immutable set search_path='' as $rule$
 $rule$;
 create or replace function eden_private.martial_validate_targets(room uuid,actor uuid,rule jsonb,p jsonb) returns jsonb
 language plpgsql security definer set search_path='' as $targets$
-declare scope text:=rule->>'scope'; a jsonb; id text; k text; n text; seen text[]:=array[]::text[]; out_targets jsonb:='[]'::jsonb; maximum integer:=coalesce((rule->>'max')::integer,1);
+declare scope text:=rule->>'scope'; a jsonb; target_id_text text; k text; n text; seen text[]:=array[]::text[]; out_targets jsonb:='[]'::jsonb; maximum integer:=coalesce((rule->>'max')::integer,1);
 begin
  if scope='self' then
   select name into n from public.eden_characters where public.eden_characters.id=actor;
@@ -87,17 +90,17 @@ begin
  if jsonb_typeof(p->'targets') is distinct from 'array' or jsonb_array_length(p->'targets') not between 1 and maximum then raise exception 'Selecione os alvos válidos'; end if;
  if coalesce((rule->>'zone')::boolean,false) and nullif(trim(p->>'zone'),'') is null then raise exception 'Informe a zona afetada'; end if;
  for a in select value from jsonb_array_elements(p->'targets') loop
-  id:=a->>'id';k:=a->>'kind';
-  if id is null or id=any(seen) then raise exception 'Alvo duplicado ou inválido';end if;seen:=array_append(seen,id);
+  target_id_text:=a->>'id';k:=a->>'kind';
+  if target_id_text is null or target_id_text=any(seen) then raise exception 'Alvo duplicado ou inválido';end if;seen:=array_append(seen,target_id_text);
   n:=null;
   if scope in ('ally','allies') and k='player' then
-   if coalesce((rule->>'others')::boolean,false) and id=actor::text then raise exception 'Escolha outro aliado'; end if;
-   select c.name into n from public.eden_health_presence p2 join public.eden_characters c on c.id=p2.character_id where p2.room_id=room and c.id::text=id;
+   if coalesce((rule->>'others')::boolean,false) and target_id_text=actor::text then raise exception 'Escolha outro aliado'; end if;
+   select c.name into n from public.eden_health_presence p2 join public.eden_characters c on c.id=p2.character_id where p2.room_id=room and c.id::text=target_id_text;
   elsif scope in ('monster','monsters') and k='monster' then
-   select x->>'name' into n from eden_private.rooms r cross join lateral jsonb_array_elements(r.snapshot->'monsters') x where r.id=room and x->>'instanceId'=id;
+   select x->>'name' into n from eden_private.rooms r cross join lateral jsonb_array_elements(r.snapshot->'monsters') x where r.id=room and x->>'instanceId'=target_id_text;
   end if;
   if n is null then raise exception 'Alvo não pertence à sala'; end if;
-  out_targets:=out_targets||jsonb_build_array(jsonb_build_object('id',id,'kind',k,'name',n));
+  out_targets:=out_targets||jsonb_build_array(jsonb_build_object('id',target_id_text,'kind',k,'name',n));
  end loop;
  return jsonb_build_object('targets',out_targets,'zone',left(coalesce(p->>'zone',''),120));
 end;
@@ -129,7 +132,7 @@ declare id text; rule jsonb; spec jsonb;
 begin
  if old.status='pending' and new.status='accepted' and new.direction='player' then
   id:=new.martial_info->>'item';rule:=eden_private.martial_effect_rule(id);
-  if coalesce((rule->>'onHit')::boolean,false) then
+  if coalesce((rule->>'onHit')::boolean,false) and (id<>'marcial:ofensiva:5' or coalesce((new.martial_info->>'damage')::integer,0)>0) then
    spec:=eden_private.martial_catalog(id);
    insert into eden_private.ability_requests(room_id,character_id,actor_name,item_id,name,effect,action,payload)
    values(new.room_id,new.actor_id::uuid,new.actor_name,id,spec->>'name',spec->>'effect','effect',jsonb_build_object('targets',jsonb_build_array(jsonb_build_object('id',new.target_id,'kind','monster','name',new.target_name)),'notes','Ataque confirmado. Verifique se causou dano e se a condição se aplica.','attack',new.id));
@@ -140,13 +143,65 @@ end;
 $onhit$;
 drop trigger if exists paragon_martial_on_hit on eden_private.attack_requests;
 create trigger paragon_martial_on_hit after update of status on eden_private.attack_requests for each row execute function eden_private.martial_on_hit();
-create or replace function public.eden_character_martial_attack_v2(p_room uuid,p_character uuid,p_item text,p_weapon text,p_target text,p_anchor integer,p_bonus integer[],p_rotation integer,p_origin integer,p_roll jsonb) returns uuid language plpgsql security definer set search_path='' as $attack$
-declare r eden_private.rooms; spec jsonb; d jsonb; target jsonb; g jsonb; placed jsonb; mode text; i integer; count_bonus integer; v integer; damage_bonus integer; result uuid; n text; original_grid jsonb; final_center integer; test_meta jsonb; label text;
+create or replace function eden_private.martial_history(p_room uuid,p_character uuid) returns jsonb
+language sql stable security definer set search_path='' as $history$
+ select coalesce(jsonb_agg(to_jsonb(q) order by q.created_at desc),'[]'::jsonb) from (
+ select a.id,a.direction,a.actor_id,a.actor_name,a.target_id,a.target_name,a.status,a.created_at,a.martial_info
+ from eden_private.attack_requests a where a.room_id=p_room and a.created_at>=coalesce((select c.started_at from eden_private.martial_combat_clock c where c.room_id=p_room),'-infinity'::timestamptz)
+ and ((a.direction='player' and a.actor_id=p_character::text and a.status='accepted') or (a.direction='monster' and a.target_id=p_character::text and a.status='rejected' and a.martial_info->>'miss'='true'))
+ order by a.created_at desc limit 50) q
+$history$;
+create or replace function public.eden_master_martial_miss(p_room uuid,p_owner uuid,p_monster text,p_player uuid) returns uuid
+language plpgsql security definer set search_path='' as $miss$
+declare r eden_private.rooms; a jsonb; n text; result uuid; g jsonb;
+begin
+ select * into r from eden_private.rooms where id=p_room and owner_token=p_owner and master_id=auth.uid() and expires_at>now() for update;
+ if not found then raise exception 'Mestre não autorizado'; end if;
+ select value into a from jsonb_array_elements(r.snapshot->'monsters') where value->>'instanceId'=p_monster;
+ if a is null then raise exception 'Monstro indisponível'; end if;
+ select c.name into n from public.eden_characters c join public.eden_health_presence p on p.character_id=c.id where p.room_id=p_room and c.id=p_player;
+ if n is null then raise exception 'Jogador indisponível'; end if;
+ select jsonb_agg(0) into g from generate_series(1,81);
+ insert into eden_private.attack_requests(room_id,direction,actor_id,actor_name,target_id,target_name,attack_name,cells,status,resolved_at,martial_info)
+ values(p_room,'monster',p_monster,a->>'name',p_player::text,n,'Erro corpo a corpo',g,'rejected',now(),jsonb_build_object('miss',true)) returning id into result;
+ return result;
+end;
+$miss$;
+create or replace function public.eden_master_martial_participants(p_room uuid,p_owner uuid) returns jsonb
+language plpgsql security definer set search_path='' as $participants$
+declare r eden_private.rooms;
+begin
+ select * into r from eden_private.rooms where id=p_room and owner_token=p_owner and master_id=auth.uid() and expires_at>now();
+ if not found then raise exception 'Mestre não autorizado'; end if;
+ return jsonb_build_object('monsters',coalesce((select jsonb_agg(jsonb_build_object('id',x->>'instanceId','name',x->>'name')) from jsonb_array_elements(r.snapshot->'monsters') x),'[]'::jsonb),
+ 'players',coalesce((select jsonb_agg(jsonb_build_object('id',c.id,'name',c.name)) from public.eden_health_presence p join public.eden_characters c on c.id=p.character_id where p.room_id=p_room),'[]'::jsonb));
+end;
+$participants$;
+revoke all on function eden_private.martial_history(uuid,uuid),public.eden_master_martial_miss(uuid,uuid,text,uuid),public.eden_master_martial_participants(uuid,uuid) from public,anon,authenticated;
+grant execute on function public.eden_master_martial_miss(uuid,uuid,text,uuid),public.eden_master_martial_participants(uuid,uuid) to authenticated;
+
+create or replace function public.eden_character_martial_attack_v2(p_room uuid,p_character uuid,p_item text,p_weapon text,p_target text,p_anchor integer,p_bonus integer[],p_rotation integer,p_origin integer,p_roll jsonb,p_parent uuid) returns uuid language plpgsql security definer set search_path='' as $attack$
+declare r eden_private.rooms; spec jsonb; d jsonb; target jsonb; g jsonb; placed jsonb; mode text; i integer; count_bonus integer; v integer; damage_bonus integer; result uuid; n text; original_grid jsonb; final_center integer; test_meta jsonb; label text; prior eden_private.attack_requests; started timestamptz;
 begin
  perform eden_private.require_character(p_room,p_character);
  select * into r from eden_private.rooms where id=p_room and expires_at>now() for update;
  if not found then raise exception 'Sala indisponível'; end if;
  spec:=eden_private.martial_catalog(p_item); mode:=spec->>'mode';
+ started:=coalesce((select started_at from eden_private.martial_combat_clock where room_id=p_room),'-infinity'::timestamptz);
+ if p_item in ('marcial:ofensiva:4','marcial:ofensiva:7','marcial:defesa:5') then
+  select * into prior from eden_private.attack_requests where id=p_parent and room_id=p_room and created_at>=started;
+  if not found then raise exception 'Selecione o ataque que ativou esta técnica'; end if;
+  if p_item='marcial:defesa:5' then
+   if prior.direction<>'monster' or prior.target_id<>p_character::text or prior.martial_info->>'miss' is distinct from 'true' or prior.actor_id<>p_target then raise exception 'Contra-ataque exige o erro corpo a corpo do inimigo'; end if;
+  else
+   if prior.direction<>'player' or prior.actor_id<>p_character::text or prior.status<>'accepted' or nullif(prior.martial_info->>'weapon','') is null then raise exception 'Ataque físico anterior indisponível'; end if;
+   if prior.martial_info->>'item' in ('marcial:ofensiva:4','marcial:ofensiva:7','marcial:defesa:5') then raise exception 'Ataques adicionais não encadeiam outras técnicas'; end if;
+   if p_item='marcial:ofensiva:4' and prior.martial_info->>'weapon'<>p_weapon then raise exception 'Use a arma do ataque anterior'; end if;
+   if p_item='marcial:ofensiva:7' and (prior.martial_info->>'kill' is distinct from 'true' or prior.target_id=p_target) then raise exception 'Carnificina exige um alvo derrotado e outro inimigo'; end if;
+  end if;
+  if exists(select 1 from eden_private.attack_requests where room_id=p_room and actor_id=p_character::text and martial_info->>'parent'=p_parent::text and status in ('pending','accepted')) then raise exception 'Esse gatilho já foi utilizado'; end if;
+ elsif p_parent is not null then raise exception 'Gatilho inválido'; end if;
+ if p_item='marcial:precisao:3' and not exists(select 1 from eden_private.attack_requests where room_id=p_room and actor_id=p_character::text and target_id=p_target and status='accepted' and created_at>=started and coalesce((martial_info->>'damage')::integer,0)>0) then raise exception 'Leitura do Alvo exige ter atingido este inimigo neste combate'; end if;
  if coalesce(mode,'')='' then raise exception 'Esta técnica não é um ataque de arma'; end if;
  select data into d from public.eden_player_items where character_id=p_character and owner_id=auth.uid() and item_id=p_weapon and kind='weapon' and coalesce(data->>'category','') not in ('escudo','roupa');
  if not found then raise exception 'Arma não adquirida'; end if;
@@ -180,7 +235,7 @@ begin
  perform eden_private.martial_spend(p_room,p_character,p_item);
  select name into n from public.eden_characters where id=p_character;
  insert into eden_private.attack_requests(room_id,direction,actor_id,actor_name,target_id,target_name,attack_name,cells,martial_info)
- values(p_room,'player',p_character::text,n,p_target,coalesce(target->>'name','Monstro'),left((spec->>'name')||' · '||coalesce(d->>'name','Arma'),120),placed,jsonb_build_object('item',p_item,'weapon',p_weapon,'rotation',p_rotation,'origin',p_origin,'roll',test_meta,'effect',spec->>'effect')) returning id into result;
+ values(p_room,'player',p_character::text,n,p_target,coalesce(target->>'name','Monstro'),left((spec->>'name')||' · '||coalesce(d->>'name','Arma'),120),placed,jsonb_build_object('item',p_item,'weapon',p_weapon,'rotation',p_rotation,'origin',p_origin,'parent',p_parent,'roll',test_meta,'effect',spec->>'effect')) returning id into result;
  return result;
 end;
 $attack$;
@@ -188,6 +243,8 @@ create or replace function public.eden_character_ability_request(p_room uuid,p_c
 declare d jsonb; k text; spec jsonb; heal jsonb; w text; n text; result uuid; a jsonb; t uuid; i integer; v integer; total integer:=0; target_count integer:=0; seen uuid[]:=array[]::uuid[]; req eden_private.attack_requests; mitigation integer; c jsonb; structured jsonb; rule jsonb; z text; a_id text; h public.eden_player_health; left_pv integer; layer jsonb; absorbed integer; pick integer;
 begin
  perform eden_private.require_character(p_room,p_character);
+ perform 1 from eden_private.rooms where id=p_room and expires_at>now() for update;
+ if not found then raise exception 'Sala indisponível'; end if;
  select data,kind into d,k from public.eden_player_items where character_id=p_character and owner_id=auth.uid() and item_id=p_item and kind in ('spell','martial');
  if not found then raise exception 'Habilidade não adquirida'; end if;
  select world_id,name into w,n from public.eden_characters where id=p_character;
@@ -195,6 +252,8 @@ begin
  if p_action is null or p_action not in ('effect','heal','defend') or p_payload is null or jsonb_typeof(p_payload)<>'object' or octet_length(p_payload::text)>25000 then raise exception 'Ação inválida'; end if;
  if exists(select 1 from eden_private.ability_requests where room_id=p_room and character_id=p_character and status='pending') then raise exception 'Aguarde a decisão do mestre sobre a habilidade anterior'; end if;
  if p_action='effect' and k='martial' then
+  if coalesce(spec->>'mode','')<>'' and p_item not in ('marcial:precisao:6','marcial:precisao:7') then raise exception 'Use esta técnica na ação de ataque'; end if;
+  if p_item in ('marcial:precisao:6','marcial:precisao:7') and not (p_payload ? 'roll') then raise exception 'Registre o teste na ação de ataque'; end if;
   rule:=eden_private.martial_effect_rule(p_item);
   if rule is not null then structured:=eden_private.martial_validate_targets(p_room,p_character,rule,p_payload);p_payload:=p_payload||structured; end if;
   if p_item in ('marcial:precisao:6','marcial:precisao:7') and p_payload ? 'roll' then perform eden_private.martial_check_roll(p_item,p_payload->'roll',false); end if;
@@ -320,7 +379,7 @@ create or replace function public.eden_character_martial_state(p_room uuid,p_cha
 begin
  perform eden_private.require_character(p_room,p_character);
  return jsonb_build_object('used',coalesce((select jsonb_object_agg(item_id,used) from eden_private.martial_usage where room_id=p_room and character_id=p_character),'{}'::jsonb),
- 'active',eden_private.martial_active(p_room), 'requests',coalesce((select jsonb_agg(to_jsonb(q) order by q.created_at desc) from (select id,name,action,status,created_at,payload from eden_private.ability_requests where room_id=p_room and character_id=p_character order by created_at desc limit 15) q),'[]'::jsonb));
+ 'active',eden_private.martial_active(p_room),'history',eden_private.martial_history(p_room,p_character), 'requests',coalesce((select jsonb_agg(to_jsonb(q) order by q.created_at desc) from (select id,name,action,status,created_at,payload from eden_private.ability_requests where room_id=p_room and character_id=p_character order by created_at desc limit 15) q),'[]'::jsonb));
 end;
 $state$;
 create or replace function public.eden_master_martial_reset(p_room uuid,p_owner uuid) returns boolean language plpgsql security definer set search_path='' as $reset$
@@ -329,11 +388,57 @@ begin
  if not found then raise exception 'Mestre não autorizado'; end if;
  if exists(select 1 from eden_private.ability_requests where room_id=p_room and status='pending') or exists(select 1 from eden_private.attack_requests where room_id=p_room and status='pending') then raise exception 'Resolva as propostas pendentes antes de iniciar outro combate'; end if;
  delete from eden_private.martial_usage where room_id=p_room;
+ insert into eden_private.martial_combat_clock(room_id,started_at) values(p_room,now()) on conflict(room_id) do update set started_at=excluded.started_at;
  update eden_private.ability_requests set expired_at=now() where room_id=p_room and action='effect' and status='accepted' and expired_at is null;
  return true;
 end;
 $reset$;
 revoke all on function eden_private.martial_rotate(jsonb,integer),eden_private.martial_center_anchor(jsonb,integer),eden_private.martial_anchor_center(jsonb,integer),eden_private.martial_check_roll(text,jsonb,boolean),eden_private.martial_remaining_pv(public.eden_player_health,jsonb,uuid),eden_private.martial_effect_rule(text),eden_private.martial_validate_targets(uuid,uuid,jsonb,jsonb),eden_private.martial_active(uuid),eden_private.martial_on_hit() from public,anon,authenticated;
-revoke all on function public.eden_character_martial_attack_v2(uuid,uuid,text,text,text,integer,integer[],integer,integer,jsonb),public.eden_master_martial_active(uuid,uuid),public.eden_master_martial_expire(uuid,uuid,uuid) from public,anon,authenticated;
-grant execute on function public.eden_character_martial_attack_v2(uuid,uuid,text,text,text,integer,integer[],integer,integer,jsonb),public.eden_master_martial_active(uuid,uuid),public.eden_master_martial_expire(uuid,uuid,uuid) to authenticated;
+revoke all on function public.eden_character_martial_attack_v2(uuid,uuid,text,text,text,integer,integer[],integer,integer,jsonb,uuid),public.eden_master_martial_active(uuid,uuid),public.eden_master_martial_expire(uuid,uuid,uuid) from public,anon,authenticated;
+revoke all on function public.eden_character_martial_attack(uuid,uuid,text,text,text,integer,integer[]) from public,anon,authenticated;
+grant execute on function public.eden_character_martial_attack_v2(uuid,uuid,text,text,text,integer,integer[],integer,integer,jsonb,uuid),public.eden_master_martial_active(uuid,uuid),public.eden_master_martial_expire(uuid,uuid,uuid) to authenticated;
+create or replace function public.eden_character_attack_player(p_room uuid,p_character uuid,p_item text,p_secondary boolean,p_target text,p_anchor integer)
+returns uuid language plpgsql security definer set search_path='' as $$
+declare u uuid:=auth.uid(); r eden_private.rooms; d jsonb; k text; target jsonb; g jsonb; n text; result uuid;
+begin
+ perform eden_private.require_character(p_room,p_character);
+ select * into r from eden_private.rooms where id=p_room and expires_at>now() for update;
+ if not found then raise exception 'Sala indisponível'; end if;
+ select data,kind into d,k from public.eden_player_items where owner_id=u and character_id=p_character and item_id=p_item;
+ if not found or k not in ('weapon','spell') or (k='weapon' and coalesce(d->>'category','') in ('escudo','roupa')) then raise exception 'Ataque não adquirido'; end if;
+ if p_secondary and (k<>'spell' or coalesce(d->>'second','false')<>'true') then raise exception 'Ataque secundário indisponível'; end if;
+ select value into target from jsonb_array_elements(r.snapshot->'monsters') where value->>'instanceId'=p_target;
+ if target is null then raise exception 'Monstro indisponível; mestre precisa publicar o encontro atualizado'; end if;
+ g:=eden_private.attack_grid(case when p_secondary then d->'secondary' else d->'grid' end,p_anchor);
+ if exists(select 1 from eden_private.attack_requests where room_id=p_room and actor_id=p_character::text and direction='player' and status='pending') then raise exception 'Aguarde a confirmação do ataque anterior'; end if;
+ select name into n from public.eden_characters where id=p_character and owner_id=u;
+ insert into eden_private.attack_requests(room_id,direction,actor_id,actor_name,target_id,target_name,attack_name,cells,martial_info) values(p_room,'player',p_character::text,coalesce(n,'Jogador'),p_target,coalesce(target->>'name','Monstro'),left(coalesce(d->>'name','Ataque'),120)||case when p_secondary then ' (secundário)' else '' end,g,case when k='weapon' then jsonb_build_object('weapon',p_item) else '{}'::jsonb end) returning id into result;
+ return result;
+end $$;
+create or replace function public.eden_attack_resolve_master(p_room uuid,p_owner uuid,p_id uuid,p_accept boolean,p_snapshot jsonb)
+returns jsonb language plpgsql security definer set search_path='' as $$
+declare r eden_private.rooms; a eden_private.attack_requests; m jsonb; j integer; i integer; pv integer; damage integer; snap jsonb; actual integer:=0; before_total integer:=0; after_total integer:=0; initial_pv integer;
+begin
+ if p_accept is null then raise exception 'Confirmação inválida'; end if;
+ select * into r from eden_private.rooms where id=p_room and owner_token=p_owner and expires_at>now() for update;
+ if not found then raise exception 'Credencial do mestre inválida'; end if;
+ select * into a from eden_private.attack_requests where id=p_id and room_id=p_room and direction='player' and status='pending' for update;
+ if not found then raise exception 'Ataque já resolvido'; end if;
+ snap:=r.snapshot;
+ if p_accept then
+  if p_snapshot is null or jsonb_typeof(p_snapshot->'monsters')<>'array' or octet_length(p_snapshot::text)>2000000 then raise exception 'Encontro inválido'; end if;
+  snap:=p_snapshot;
+  select (ord-1)::integer,value into j,m from jsonb_array_elements(snap->'monsters') with ordinality as t(value,ord) where value->>'instanceId'=a.target_id;
+  if not found or jsonb_array_length(m->'cells')<>81 then raise exception 'Alvo não está mais no encontro'; end if;
+  for i in 0..80 loop
+   initial_pv:=(m->'cells'->i->>'pv')::integer;damage:=(a.cells->>i)::integer;
+   pv:=greatest(0,initial_pv-damage);before_total:=before_total+initial_pv;after_total:=after_total+pv;actual:=actual+initial_pv-pv;
+   if damage=0 then continue; end if;
+   snap:=jsonb_set(snap,array['monsters',j::text,'cells',i::text,'pv'],to_jsonb(pv));
+  end loop;
+  update eden_private.rooms set snapshot=snap,updated_at=now(),expires_at=now()+interval '7 days' where id=p_room;
+ end if;
+ update eden_private.attack_requests set status=case when p_accept then 'accepted' else 'rejected' end,resolved_at=now(),martial_info=coalesce(martial_info,'{}'::jsonb)||jsonb_build_object('damage',actual,'kill',p_accept and before_total>0 and after_total=0) where id=p_id;
+ return snap;
+end $$;
 commit;

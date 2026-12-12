@@ -22,9 +22,10 @@ function defenseCells(raw,target,cap,preferred=null){
 }
 function rotate(raw,turns){let a=window.EdenAttackUI.arr(raw);for(let r=0;r<turns;r++){const b=Array(81).fill(0);a.forEach((v,i)=>b[(i%9)*9+8-Math.floor(i/9)]=v);a=b}return a}
 const geometry=id=>id==='marcial:precisao:5'?'rotate':id==='marcial:precisao:1'?'shift':'';
+const extraAttack=id=>['marcial:ofensiva:4','marcial:ofensiva:7','marcial:defesa:5'].includes(id);
 const reroll=id=>id==='marcial:precisao:6'?'one':id==='marcial:precisao:7'?'both':'';
 const fixedModifier=id=>({'marcial:ofensiva:4':-2,'marcial:mobilidade:4':1,'marcial:precisao:0':1,'marcial:precisao:3':1,'marcial:precisao:8':1})[id]||0;
 function remainingPV(target,hit){if(!target||!Array.isArray(target.current))return null;return target.current.reduce((n,v,i)=>n+Math.max(0,Number(v)-Math.max(0,(Number(hit[i])||0)-(Number(target.protection?.[i])||0))),0)}
 function effectsFor(active,id,opponent,actor,stat){const rows=(active||[]).filter(e=>{const r=e.rule;if(!r)return false;const target=e.targets?.some(t=>t.id===id),against=e.targets?.some(t=>t.id===opponent);if(r.stat!==stat&&!(stat==='attack'&&e.item==='marcial:tatica:8'))return false;if(r.actor)return e.actor===id&&against;if(r.alliesAgainst)return e.actor!==id&&against;if(r.excludeActor&&e.actor===actor)return false;return target});const groups=new Map();for(const e of rows){let v=stat==='attack'&&e.item==='marcial:tatica:8'?-1:e.rule.value||0;const key=e.item;const old=groups.get(key)||0;if(Math.abs(v)>Math.abs(old))groups.set(key,v)}return {value:[...groups.values()].reduce((a,b)=>a+b,0),rows}}
-return {all,map,mode,available,variants,modified,healRule,defenseCap,defenseCells,rotate,geometry,reroll,fixedModifier,remainingPV,effectRules,effectsFor};
+return {all,map,mode,available,variants,modified,healRule,defenseCap,defenseCells,rotate,geometry,reroll,fixedModifier,remainingPV,effectRules,effectsFor,extraAttack};
 })();
