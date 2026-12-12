@@ -12,3 +12,5 @@ Migração adicional: interacoes-marciais-supabase.sql. Rotação Perfeita e Aju
 Ataque Duplo e Carnificina agora exigem o gatilho de ataque físico confirmado no histórico do combate; Carnificina exige derrota real e alvo distinto, Ataque Duplo usa a mesma arma. Contra-ataque exige o erro corpo a corpo registrado pelo mestre. Leitura do Alvo exige dano anterior confirmado. A calculadora de acerto mostra atributo salvo, bônus da técnica e efeitos ativos, com Guarda publicada quando disponível. O mestre continua confirmando os testes e consumindo/encerrando efeitos no momento apropriado, sem um motor de zonas/turnos.
 
 Os gatilhos Pressão Contínua, Fúria Curta, Recuo Seguro e Pressão Coordenada também referenciam um ataque confirmado. Execução permite distribuir dois pontos de dano nas casas do molde. O mestre dispõe de cálculo de iniciativa (2d6 + AGI + efeitos), com publicação explícita da ordem; os efeitos de acerto e Guarda aparecem nos testes do mestre. Expiração, ações de movimento, alcance e condições de uso continuam a exigir condução do mestre.
+
+Firmeza possui calculadora de teste de resistência na área de passivas, com atributo escolhido e +1 fixo.

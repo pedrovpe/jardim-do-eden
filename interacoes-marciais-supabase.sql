@@ -253,6 +253,7 @@ begin
  if p_action is null or p_action not in ('effect','heal','defend') or p_payload is null or jsonb_typeof(p_payload)<>'object' or octet_length(p_payload::text)>25000 then raise exception 'Ação inválida'; end if;
  if exists(select 1 from eden_private.ability_requests where room_id=p_room and character_id=p_character and status='pending') then raise exception 'Aguarde a decisão do mestre sobre a habilidade anterior'; end if;
  if p_action='effect' and k='martial' then
+  if p_item in ('marcial:defesa:1','marcial:defesa:4','marcial:defesa:7','marcial:defesa:9','marcial:mobilidade:8','marcial:defesa:2') then raise exception 'Use a reação no ataque recebido; Firmeza é passiva'; end if;
   if coalesce(spec->>'mode','')<>'' and p_item not in ('marcial:precisao:6','marcial:precisao:7') then raise exception 'Use esta técnica na ação de ataque'; end if;
   if p_item in ('marcial:precisao:6','marcial:precisao:7') and not (p_payload ? 'roll') then raise exception 'Registre o teste na ação de ataque'; end if;
   rule:=eden_private.martial_effect_rule(p_item);
